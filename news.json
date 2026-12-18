@@ -1,219 +1,984 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T23:31:54.152236+00:00",
-  "last_success_at": "2026-12-17T23:31:54.152236+00:00",
-  "status": "partial",
+  "generated_at": "2026-12-18T02:40:37.109376+00:00",
+  "last_success_at": "2026-12-18T02:40:37.109376+00:00",
+  "status": "ok",
   "sources": [
     {
       "id": "ai",
       "name": "AI・生成AI",
       "url": "https://news.google.com/rss/search?q=%28%E7%94%9F%E6%88%90AI+OR+%E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BD+OR+OpenAI+OR+NVIDIA%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
-      "status": "error",
-      "count": 0,
-      "error": "HTTPError",
-      "last_success_at": "2026-12-17T20:00:08.948446+00:00"
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
+      "status": "ok",
+      "count": 96,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "robotics",
       "name": "ロボット・自動化",
       "url": "https://news.google.com/rss/search?q=%28%E3%83%95%E3%82%A1%E3%83%8A%E3%83%83%E3%82%AF+OR+%E5%AE%89%E5%B7%9D%E9%9B%BB%E6%A9%9F+OR+%E3%83%8F%E3%83%BC%E3%83%A2%E3%83%8B%E3%83%83%E3%82%AF%E3%83%BB%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%29+%28AI+OR+%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88+OR+%E8%87%AA%E5%8B%95%E5%8C%96+OR+%E6%B1%BA%E7%AE%97+OR+%E5%8F%97%E6%B3%A8%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
       "count": 14,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "quantum",
       "name": "量子・IOWN",
       "url": "https://news.google.com/rss/search?q=%28%E9%87%8F%E5%AD%90%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF+OR+IOWN+OR+%E5%85%89%E5%8D%8A%E5%B0%8E%E4%BD%93%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
-      "count": 73,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "count": 75,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "chips",
       "name": "半導体・計算基盤",
       "url": "https://news.google.com/rss/search?q=%28AI%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC+OR+GPU%29+%28%E7%99%BA%E8%A1%A8+OR+%E6%8F%90%E6%90%BA+OR+%E6%8A%95%E8%B3%87+OR+%E8%A6%8F%E5%88%B6%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
       "count": 97,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "official",
       "name": "企業公式発表の検索",
       "url": "https://news.google.com/rss/search?q=%28AI+OR+%E7%94%9F%E6%88%90AI+OR+%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88+OR+%E9%87%8F%E5%AD%90+OR+IOWN%29+%28site%3Aglobal.ntt+OR+site%3Anec.com+OR+site%3Aglobal.fujitsu+OR+site%3Ayaskawa.co.jp+OR+site%3Afanuc.co.jp+OR+site%3Ahds.co.jp+OR+site%3Anvidianews.nvidia.com%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
-      "count": 12,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "count": 13,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "corporate_events",
       "name": "国内企業・決算材料",
       "url": "https://news.google.com/rss/search?q=%28%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%BB%92%E5%AD%97%E8%BB%A2%E6%8F%9B+OR+%E6%9C%80%E9%AB%98%E7%9B%8A+OR+%E5%A2%97%E9%85%8D+OR+%E6%B8%9B%E9%85%8D+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%A4%A7%E5%9E%8B%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E8%B2%B7%E5%8F%8E+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+%E6%A0%AA+when%3A2d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
-      "count": 72,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "count": 74,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "official_disclosures",
       "name": "公式開示・取引所情報",
       "url": "https://news.google.com/rss/search?q=%28AI+OR+%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88+OR+%E9%87%8F%E5%AD%90+OR+%E5%8D%8A%E5%B0%8E%E4%BD%93+OR+%E6%B1%BA%E7%AE%97%29+%28site%3Ajpx.co.jp+OR+site%3Arelease.tdnet.info%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
-      "count": 23,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "count": 22,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-1",
       "name": "監視企業の決算・公式材料 1",
       "url": "https://news.google.com/rss/search?q=%28%22%E5%AF%8C%E5%A3%AB%E9%80%9A%22+OR+%22NTT%22+OR+%22%E3%82%BD%E3%83%8B%E3%83%BC%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%22+OR+%22%E3%82%BD%E3%83%95%E3%83%88%E3%83%90%E3%83%B3%E3%82%AF%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%22+OR+%22NEC%22+OR+%22%E6%97%A5%E7%AB%8B%E8%A3%BD%E4%BD%9C%E6%89%80%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
-      "count": 41,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "count": 44,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-2",
       "name": "監視企業の決算・公式材料 2",
       "url": "https://news.google.com/rss/search?q=%28%22%E3%81%95%E3%81%8F%E3%82%89%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%22+OR+%22PKSHA+Technology%22+OR+%22%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A%22+OR+%22%E4%B8%89%E8%8F%B1UFJ%E3%83%95%E3%82%A3%E3%83%8A%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%22+OR+%22%E3%83%95%E3%82%A1%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AA%E3%83%86%E3%82%A4%E3%83%AA%E3%83%B3%E3%82%B0%22+OR+%22%E3%83%95%E3%82%A3%E3%83%BC%E3%83%81%E3%83%A3%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
-      "count": 20,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "count": 21,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-3",
       "name": "監視企業の決算・公式材料 3",
       "url": "https://news.google.com/rss/search?q=%28%22%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC%EF%BC%86%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC%22+OR+%22%E3%82%AB%E3%82%A6%E3%83%AA%E3%82%B9%22+OR+%22%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%AB%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%22+OR+%22%E3%83%95%E3%82%A1%E3%83%8A%E3%83%83%E3%82%AF%22+OR+%22%E5%AE%89%E5%B7%9D%E9%9B%BB%E6%A9%9F%22+OR+%22%E3%83%8F%E3%83%BC%E3%83%A2%E3%83%8B%E3%83%83%E3%82%AF%E3%83%BB%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%83%BB%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%BA%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
       "count": 32,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-4",
       "name": "監視企業の決算・公式材料 4",
       "url": "https://news.google.com/rss/search?q=%28%22%EF%BC%A1%EF%BC%AE%EF%BC%B9%EF%BC%A3%EF%BC%AF%EF%BC%AC%EF%BC%AF%EF%BC%B2%22+OR+%22%E3%83%AF%E3%83%83%E3%83%84%22+OR+%22%E6%9D%B1%E5%AE%9D%22+OR+%22%E5%87%BA%E5%85%89%E8%88%88%E7%94%A3%22+OR+%22%E6%9D%B1%E3%83%86%E3%82%AF%22+OR+%22%E3%82%B3%E3%82%B9%E3%83%A2%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
-      "count": 13,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "count": 12,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-5",
       "name": "監視企業の決算・公式材料 5",
       "url": "https://news.google.com/rss/search?q=%28%22%E4%BA%AC%E6%88%90%E9%9B%BB%E9%89%84%22+OR+%22%E3%82%AA%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%AB%E3%83%A9%E3%83%B3%E3%83%89%22+OR+%22%E9%A3%9B%E5%B3%B6%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%22+OR+%22%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88+%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%96%22+OR+%22%E5%A4%A7%E9%98%AA%E7%93%A6%E6%96%AF%22+OR+%22%E6%9D%B1%E9%82%A6%E7%93%A6%E6%96%AF%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
       "count": 29,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-6",
       "name": "監視企業の決算・公式材料 6",
       "url": "https://news.google.com/rss/search?q=%28%22%E5%B1%B1%E5%B4%8E%E8%A3%BD%E3%83%91%E3%83%B3%22+OR+%22%E3%83%9F%E3%83%84%E3%82%A6%E3%83%AD%E3%82%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%22+OR+%22%EF%BC%A9%EF%BC%AE%EF%BC%B4%EF%BC%AC%EF%BC%AF%EF%BC%AF%EF%BC%B0%22+OR+%22%E3%82%AF%E3%82%AF%E3%83%AC%E3%83%96%E3%83%BB%E3%82%A2%E3%83%89%E3%83%90%E3%82%A4%E3%82%B6%E3%83%BC%E3%82%BA%22+OR+%22%E5%AE%9D%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%22+OR+%22%E3%83%9A%E3%83%AB%E3%82%BB%E3%82%A6%E3%82%B9%E3%83%97%E3%83%AD%E3%83%86%E3%82%AA%E3%83%9F%E3%82%AF%E3%82%B9%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
-      "count": 19,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "count": 18,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-7",
       "name": "監視企業の決算・公式材料 7",
       "url": "https://news.google.com/rss/search?q=%28%22%E3%82%BB%E3%83%AA%E3%82%A2%22+OR+%22%EF%BC%AB%EF%BD%85%EF%BD%85%EF%BC%B0%EF%BD%85%EF%BD%92%E6%8A%80%E7%A0%94%22+OR+%22%E5%8F%A4%E6%B2%B3%E9%9B%BB%E6%B0%97%E5%B7%A5%E6%A5%AD%22+OR+%22%E3%82%BD%E3%83%95%E3%83%88%E3%83%90%E3%83%B3%E3%82%AF%22+OR+%22%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%84%E3%83%BB%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%E3%83%BB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%22+OR+%22%E6%97%A5%E6%9C%AC%E9%83%B5%E8%88%B9%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
-      "count": 37,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "count": 35,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-8",
       "name": "監視企業の決算・公式材料 8",
       "url": "https://news.google.com/rss/search?q=%28%22%E3%83%AA%E3%82%B1%E3%83%B3%EF%BC%AE%EF%BC%B0%EF%BC%B2%22+OR+%22%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%AB%22+OR+%22%E3%83%8F%E3%83%94%E3%83%8D%E3%83%83%E3%83%88%22+OR+%22%E3%83%9D%E3%83%BC%E3%83%88%22+OR+%22%E5%8F%A4%E9%87%8E%E9%9B%BB%E6%B0%97%22+OR+%22%E3%82%AB%E3%83%8A%E3%83%87%E3%83%B3%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
       "count": 14,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-9",
       "name": "監視企業の決算・公式材料 9",
       "url": "https://news.google.com/rss/search?q=%28%22%E3%83%99%E3%82%A4%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%88%22+OR+%22%EF%BC%B3%EF%BC%A8%EF%BC%A9%EF%BC%A6%EF%BC%B4%22+OR+%22%E8%89%AF%E5%93%81%E8%A8%88%E7%94%BB%22+OR+%22%E5%A1%A9%E9%87%8E%E7%BE%A9%E8%A3%BD%E8%96%AC%22+OR+%22%E3%83%88%E3%83%BC%E3%82%AB%E3%82%A4%22+OR+%22%E6%97%A9%E7%A8%B2%E7%94%B0%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%83%BC%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
-      "count": 17,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "count": 18,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-10",
       "name": "監視企業の決算・公式材料 10",
       "url": "https://news.google.com/rss/search?q=%28%22%E3%83%92%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%83%E3%82%AF%22+OR+%22%E3%83%95%E3%83%AA%E3%83%BC%22+OR+%22%E3%83%9E%E3%82%AD%E3%82%BF%22+OR+%22%E4%B8%AD%E9%9B%BB%E5%B7%A5%22+OR+%22%E5%95%86%E8%88%B9%E4%B8%89%E4%BA%95%22+OR+%22%E9%9D%99%E5%B2%A1%E3%82%AC%E3%82%B9%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
-      "count": 19,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "count": 21,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-11",
       "name": "監視企業の決算・公式材料 11",
       "url": "https://news.google.com/rss/search?q=%28%22%E4%B8%89%E8%8F%B1%E5%95%86%E4%BA%8B%22+OR+%22%E5%8F%82%E5%A4%A9%E8%A3%BD%E8%96%AC%22+OR+%22%E3%82%AA%E3%83%BC%E3%83%93%E3%83%83%E3%82%AF%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%22+OR+%22%E3%82%A8%E3%83%95%E3%83%94%E3%82%B3%22+OR+%22%E5%89%8D%E7%94%B0%E5%B7%A5%E7%B9%8A%22+OR+%22%E3%82%BB%E3%83%96%E3%83%B3%EF%BC%86%E3%82%A2%E3%82%A4%E3%83%BB%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
       "count": 18,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-12",
       "name": "監視企業の決算・公式材料 12",
       "url": "https://news.google.com/rss/search?q=%28%22%E5%85%B1%E7%AB%8B%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9%22+OR+%22%E4%BA%AC%E9%98%AA%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%22+OR+%22%E5%B1%B1%E4%B9%9D%22+OR+%22%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%22+OR+%22%E3%82%A4%E3%82%AA%E3%83%B3%22+OR+%22%E6%97%A5%E6%9C%AC%E7%A9%BA%E6%B8%AF%E3%83%93%E3%83%AB%E3%83%87%E3%83%B3%E3%82%B0%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
-      "count": 21,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "count": 23,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-13",
       "name": "監視企業の決算・公式材料 13",
       "url": "https://news.google.com/rss/search?q=%28%22%E3%82%B7%E3%82%B9%E3%83%A1%E3%83%83%E3%82%AF%E3%82%B9%22+OR+%22%E3%83%87%E3%82%A3%E3%83%BC%E3%83%BB%E3%82%A8%E3%83%8C%E3%83%BB%E3%82%A8%E3%83%BC%22+OR+%22%E3%82%B0%E3%83%AA%E3%83%A0%E3%82%B9%22+OR+%22%E6%97%A5%E6%9C%AC%E3%83%9A%E3%82%A4%E3%83%B3%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%22+OR+%22%E6%9D%B1%E6%98%A0%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%22+OR+%22%E3%82%AF%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
       "count": 6,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-14",
       "name": "監視企業の決算・公式材料 14",
       "url": "https://news.google.com/rss/search?q=%28%22%EF%BC%B3%EF%BC%A2%EF%BC%A9%E6%96%B0%E7%94%9F%E9%8A%80%E8%A1%8C%22+OR+%22%E3%83%80%E3%82%A4%E3%82%AD%E3%83%B3%E5%B7%A5%E6%A5%AD%22+OR+%22%E5%A4%A7%E6%9E%97%E7%B5%84%22+OR+%22%E5%85%89%E9%80%9A%E4%BF%A1%22+OR+%22%E3%83%95%E3%83%AA%E3%83%A5%E3%83%BC%22+OR+%22%E7%B6%9C%E7%A0%94%E5%8C%96%E5%AD%A6%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
       "count": 11,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-15",
       "name": "監視企業の決算・公式材料 15",
       "url": "https://news.google.com/rss/search?q=%28%22%E3%83%8E%E3%82%B8%E3%83%9E%22+OR+%22%E5%A3%B1%E7%95%AA%E5%B1%8B%22+OR+%22%EF%BD%8D%EF%BD%85%EF%BD%89%EF%BD%94%EF%BD%8F%22+OR+%22%EF%BC%B4%EF%BC%AF%EF%BC%B7%EF%BC%A1%22+OR+%22%E6%97%A5%E6%9C%AC%E7%A9%BA%E8%AA%BF%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%22+OR+%22%E7%A7%91%E7%A0%94%E8%A3%BD%E8%96%AC%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
-      "count": 4,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "count": 3,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     },
     {
       "id": "companies-16",
       "name": "監視企業の決算・公式材料 16",
       "url": "https://news.google.com/rss/search?q=%28%22%E6%97%A5%E9%89%84%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA%22+OR+%22%E3%82%AA%E3%83%BC%E3%83%9F%E3%82%B1%E3%83%B3%E3%82%B7%22+OR+%22%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A9%E3%83%A1%E3%83%86%E3%82%A3%E3%82%B9%22+OR+%22%E3%83%86%E3%82%A3%E3%83%A9%E3%83%89%22+OR+%22%E3%82%B5%E3%83%B3%E3%83%AF%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B9%22+OR+%22%E3%83%8B%E3%83%87%E3%83%83%E3%82%AF%22%29+%28%E6%B1%BA%E7%AE%97+OR+%E6%A5%AD%E7%B8%BE+OR+%E4%B8%8A%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E4%B8%8B%E6%96%B9%E4%BF%AE%E6%AD%A3+OR+%E9%85%8D%E5%BD%93+OR+%E8%87%AA%E7%A4%BE%E6%A0%AA%E8%B2%B7%E3%81%84+OR+%E5%8F%97%E6%B3%A8+OR+%E6%8F%90%E6%90%BA+OR+%E4%B8%8D%E6%AD%A3+OR+%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB%29+when%3A7d&hl=ja&gl=JP&ceid=JP%3Aja",
-      "checked_at": "2026-12-17T23:31:54.152236+00:00",
+      "checked_at": "2026-12-18T02:40:37.109376+00:00",
       "status": "ok",
-      "count": 83,
-      "last_success_at": "2026-12-17T23:31:54.152236+00:00"
+      "count": 81,
+      "last_success_at": "2026-12-18T02:40:37.109376+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "821893d83db19ac5410d7c0d",
+      "title": "ソニー生命、金銭不正授受新たに５千万円超",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02aFN5UVFQUkVubEthNkhzaS0ydEktQzlid01CbEtFdlVmdDlRdDZWUk16OC1oV0VWeFdqdTNiTmVpeHVueFN0Z3BLck9UNDMtYXZJTmZMSVB3ZVU?oc=5",
+      "publisher": "京都新聞デジタル",
+      "publisher_url": "https://www.kyoto-np.co.jp",
+      "published_at": "2026-12-18T02:34:49+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "companies-6"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [
+        {
+          "code": "6758",
+          "name": "ソニーグループ",
+          "basis": "見出しに企業名",
+          "matched": "ソニー"
+        }
+      ],
+      "official": false,
+      "priority": "重要",
+      "signal": "注意語あり・原文確認",
+      "reason": "不正",
+      "summary": "見出しに「不正」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "2ac4851fb22db57ecc1ef5f0",
+      "title": "NTT西日本の証明書発行サービスに不正アクセス、9大学で約12万人の成績証明書などが漏えい 12月10日から停止",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV0JyY2wxdWhfRHJMLUtkVDdkYloycDNmcHZRelNfQmotZ1F6bS1HWDdQRWtzM2o2VmR0Zk1oTW1nX0ZLX1dub0ljcEMwQm1RdjNWdHU0S3llM3FURmNtUnpLLURpU3h0b3BHdnNZbnVmWFdHNEJXZTBvMDEyTThKXw?oc=5",
+      "publisher": "UQライフ",
+      "publisher_url": "https://portal.uqmobile.jp",
+      "published_at": "2026-12-18T02:31:55+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "companies-1"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [
+        {
+          "code": "9432",
+          "name": "NTT",
+          "basis": "見出しに企業名",
+          "matched": "NTT"
+        }
+      ],
+      "official": false,
+      "priority": "重要",
+      "signal": "注意語あり・原文確認",
+      "reason": "不正",
+      "summary": "見出しに「不正」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "f93221a0392088f7c4d72a3c",
+      "title": "【決算速報】コーセル、今期経常を36％上方修正(株探ニュース)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRllKU1BkTXVVc3ZxSUdGdFpJWEdmVm05R0pQcG5LZEdtYWduS1dCeHpTMllaSEZ1bjhxZ3p6enR2REUwU0hOS3lSM1ZybUZta29CNmRDZ1NOSU5XVmJtUEZDTGs4azQ5QWItUXVKQmZZRkpoWnVneGFuQ2xrWG9RVTR0SVVhMnc?oc=5",
+      "publisher": "Yahoo!ファイナンス",
+      "publisher_url": "https://finance.yahoo.co.jp",
+      "published_at": "2026-12-18T02:30:53+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "corporate_events"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "上方修正／決算",
+      "summary": "見出しに「上方修正・決算」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "2be1a985b1364a5291faa047",
+      "title": "コーセル、今期経常を36％上方修正",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXMGhHWGRHZnZFTW1vMjhKd1E3TFEyR2VvTHFLOTBUYW1pY1hOcHZmeWloeHlBQTV2VzZjVVhvYmtoTS1QWTVaY0RNZzZyLVdPZl9V?oc=5",
+      "publisher": "株探",
+      "publisher_url": "https://kabutan.jp",
+      "published_at": "2026-12-18T02:30:00+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "corporate_events"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "上方修正",
+      "summary": "見出しに「上方修正」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "1fa7d4da6e015656deb4b1da",
+      "title": "ドコモ、不正アクセスで流出の顧客情報巡り見舞金 対象20万人にクオカード1000円分",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QWHNaY0M1enB0R3RDWkhOZER5U1RDV3Y1YUJhRm16d0NpVjk4UWFjVlFWeXYxZHI3ai12enBRT3NOb0FaOURpWXJSTjg4bm1SbGNfbVBLOHJ2MERDdFdNQTJNeWZ3TGRiSXhsQTBQUzB1UFJi?oc=5",
+      "publisher": "BigGo ファイナンス",
+      "publisher_url": "https://finance.biggo.jp",
+      "published_at": "2026-12-18T02:26:00+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "companies-1"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "注意語あり・原文確認",
+      "reason": "不正",
+      "summary": "見出しに「不正」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "103c904d7767f1394b873a23",
+      "title": "JT株が反落 英インペリアル、買収提案を再び拒否",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0VVZfOW1yQkFTSUJ4YTBucFhxU0I2WkFGZWxxV3FTUF9qdDgyTGZ0SXVRdlFfakhTN1NXZ1lYZUxhSTBUSkRBNEpja2xoNlpvTGxWcUlMTERjQnd5b0p6dlFnRXR3YlAtWUxLTg?oc=5",
+      "publisher": "日本経済新聞",
+      "publisher_url": "https://www.nikkei.com",
+      "published_at": "2026-12-18T02:25:38+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "corporate_events"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "買収",
+      "summary": "見出しに「買収」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "3abf75ccb700e29ed681c638",
+      "title": "LAOWA、中判対応の24mm F2ティルト・シフトレンズ受注開始",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ka240UDhWWGVNNmNLNkowRzJhVkdhMFI2enA2T3B2MWpFUlFZMVZwc1hVcDBjcHZyVmVmdGo5WmpmOFV0c0ZlWmk5Y2Y4LXNUNlBFVEFvbkpJQ1JWTGlfQQ?oc=5",
+      "publisher": "jp.pronews.com",
+      "publisher_url": "https://jp.pronews.com",
+      "published_at": "2026-12-18T02:24:23+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "companies-9"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "受注",
+      "summary": "見出しに「受注」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "c3b0b9b39e268c22663fcbe5",
+      "title": "ドコモ、見舞金１人千円 不正アクセスで情報流出",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9idHRPM0RKWHAwYi1hN1ByV3kyNUhqS3BNc0JpSUVpQ1otbVNVbV9KQ1JKSXZNU29qTjRIRlVKdHVVdmx3UDQzOFlhRWVWdk5YT0ZSdHdnZkItaUZ4cTlubkVoMlhINU83REQw?oc=5",
+      "publisher": "山陽新聞",
+      "publisher_url": "https://www.sanyonews.jp",
+      "published_at": "2026-12-18T02:17:00+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "companies-1"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "注意語あり・原文確認",
+      "reason": "不正",
+      "summary": "見出しに「不正」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "a31780df99e316c9afd4eb08",
+      "title": "万代、不正アクセス検知で一部サービスを休止",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12M2c2azlpbXNSX1djd2ZWQjRhMC1aQ0YzNE5QVkRwZ25kVlk4am5EblFjWG5SY2NPYjdGbzF0YXdlR3JpcWN2aHhwNklRWXo5LXc?oc=5",
+      "publisher": "激流オンライン",
+      "publisher_url": "https://gekiryu-online.jp",
+      "published_at": "2026-12-18T02:12:12+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "companies-12"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "注意語あり・原文確認",
+      "reason": "不正",
+      "summary": "見出しに「不正」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "742a50c9f1366f484eec57a7",
+      "title": "Hyundai Motor Group、韓国・セマングムAIデータセンター事業費を10兆ウォン（約1.2兆円）に拡大…来年3月着工",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qbGFJQnZLak5WWERXQmUwQ0hOM2JuN0VUOXpLRHVqV0NaTVBEVlRaUkI3YWVvNHFhbmZVX3kwNnpyTm5Sc0FsVHgzdE8xNTdTV3ZudW5JbE5oc3JYUVFmbHlrdmNVYVpINW1HNVhlVlEtVWtT?oc=5",
+      "publisher": "BigGo ファイナンス",
+      "publisher_url": "https://finance.biggo.jp",
+      "published_at": "2026-12-18T02:05:00+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "chips"
+      ],
+      "themes": [
+        "AI",
+        "半導体・基盤"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "ff27dc3d9f3b535a9590608a",
+      "title": "ノリタケ---大幅続伸、自社株買い実施による需給改善期待で",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbndrRU1fbHV5cTBDMVU4VVBvQVQybDdrdjU4WDZlUk1VdmNCdENiUVVJOVVIMUtWRHhNZWJfa3RUakFYTGxfVFRYYTh6b18tMXN1LTlFalpoeVlMSnlFMlZUN2thSXN3d21Lb1RybGlFcVB0c3RDMzIyc09JN3hZaGFLQ0Z2ZV9FVTc0Vlp0dXE2ZDNfVzlEMzlB0gGMAUFVX3lxTE0zeTJmQ2JlX0FFXzhnanktZ0ZsVWdCLUZOOW44TlUwOUpiQ2swOUg4VVJ6UTBxRGw0VDFRMUdPR1lzZnd3b3VUNHBjaTZQSnFnaUZRQmNCbWhCYkFFNXNsMUtRRGlJcmN4S0ZpRmNZdWdFZTRaZmQzQVc3Q2dZbjNBNGR3aVIzc1Zhdklh?oc=5",
+      "publisher": "ｄメニューニュース",
+      "publisher_url": "https://topics.smt.docomo.ne.jp",
+      "published_at": "2026-12-18T02:02:00+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "corporate_events"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "3dd0653457cee483a15f4cd7",
+      "title": "Ethereum、量子コンピュータよりもAIを警戒 PQAI対応を加速",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQWV5cTBqTXpTd3I1cEl3S2VhdEMwTHo1NHV4RXlUdmxWcm8yMjNvU0ZKYlZDeDFZMElpZ3V1dXBYa2JPMjBtOEFYdE9zV0c3UFhmVDlVTUFpOFVLS3duTEdUU0pYM0JxVW5pN3ZFSWFvVUt3bDRhNEZfTkhSVW9Nd0tzNkNXVTNuREM0YzRZbGIzZVk2SUtiZTdpalhKOThiR2hoVjROZ0pzUU5GTlE?oc=5",
+      "publisher": "디지털투데이",
+      "publisher_url": "https://www.digitaltoday.co.kr",
+      "published_at": "2026-12-18T01:58:00+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "quantum"
+      ],
+      "themes": [
+        "AI",
+        "量子・IOWN"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "c3dfe5bf46156111790d854a",
+      "title": "NTT西日本の証明書発行サービスに不正アクセス、9大学で約12万人の成績証明書などが漏えい 12月10日から停止",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TTWl6TWRSczhxTllEM2lHTWpZMFRoLVZ2WW1lNXhfME1Nc19HNVVUcUVLcFRrMUdtaDlvWjNjVGRDaXFiN0M4d3dCNHFnRklyOW91bTNZdWotR3RxM1p3eWk0NjZPY0FHSVZkRzdVT0hPLXVEYnp3N0ZhaWJPenc?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "published_at": "2026-12-18T01:57:45+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "companies-1"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [
+        {
+          "code": "9432",
+          "name": "NTT",
+          "basis": "見出しに企業名",
+          "matched": "NTT"
+        }
+      ],
+      "official": false,
+      "priority": "重要",
+      "signal": "注意語あり・原文確認",
+      "reason": "不正",
+      "summary": "見出しに「不正」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "d78504785cfa84d21ecc4720",
+      "title": "SpaceXも脱NVIDIAへ？ 独自のAIチップを開発中と報道←が、マスク氏は否定",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrQkwwdENZVVhvU3N0OWhDQmI2U1ZFc01wT1R5akQ5VVpremVaUWt6UWFuRlJOcVpTYnpIZl9aazA4ZnFyU1FsNnd0cjlQckNzMFNpXzNLVk8yRWlnYjJadmxhUWU4Njk5VUpGMjdDeEFkdw?oc=5",
+      "publisher": "Gizmodo",
+      "publisher_url": "https://www.gizmodo.jp",
+      "published_at": "2026-12-18T01:45:00+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "ai"
+      ],
+      "themes": [
+        "AI",
+        "半導体・基盤"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "6653d038ead03d8534e4169a",
+      "title": "エーザイ株を2024年1月に新NISAで100株、配当は6回とも8000円で計4万8000円。株価は7183円→5218円で「含み損」に",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDdGYtLW8taG5SVVpxejVxTjNCLXRtSlZGNjQ5V0Q5U2Zja2R0UUtJM1pEMVlfOFNwU2J4MzREZWNacDFKcUFxSFpVbkI?oc=5",
+      "publisher": "LIMO | くらしとお金の経済メディア",
+      "publisher_url": "https://limo.media",
+      "published_at": "2026-12-18T01:40:00+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "companies-2"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "a34de9683ae38ea08ef2dcd3",
+      "title": "SMT 米国高配当&自社株買いファンド(年4回決算型)【6431225A】：基準価格・投資信託情報",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DVThSV1dOckVLYVVtT0U2SEV5WEZrdzdzU0w5dlhudk13eHpkeU9EWnllb3plVGI5cmh4eEw2MUk3eXpvRWR1UmJuZzE4MU1ZMmtheg?oc=5",
+      "publisher": "Yahoo!ファイナンス",
+      "publisher_url": "https://finance.yahoo.co.jp",
+      "published_at": "2026-12-18T01:33:41+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "corporate_events"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "決算／投資",
+      "summary": "見出しに「決算・投資」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "f616e6d20ffdf56483bbb7e4",
+      "title": "スカイマーク株が一時15.3%安 中計見直し、営業利益下方修正",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KcC1RQ1k3VGpUZUF6dkdFUF9ac2cweG1BNlZmZEpvUTNOMXVPR3JtdTdQSzhDQk5GSUN0RHB3YTFBSzNIVDBST3A5X3BIQUdQOHdBTGE5NnVhRHhwa1pmNUU0T1lTQ2h5MmFPZQ?oc=5",
+      "publisher": "日本経済新聞",
+      "publisher_url": "https://www.nikkei.com",
+      "published_at": "2026-12-18T01:21:52+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "corporate_events"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "注意語あり・原文確認",
+      "reason": "下方修正",
+      "summary": "見出しに「下方修正」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "d46ccb2ccf127ec833df7b85",
+      "title": "マイクロン、輸出規制・中国需要低迷が半導体需要圧迫 株価6％超安（ロイター）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuQ3R5VE5tbk54RWw3ZFNXZVB4cnh6a1BXVWM4aGdVeXFwTDAtRVFnZXlPeVExOXQxVDEtdGRHUWJ1VlFKQVViMHRYNTdHcmJnb19SX1I4N2c3YWE1V3ZpRmllRkpLbUNReW5uX0JaWGc5c3V1b2lPcEhkZjNCWWM?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "published_at": "2026-12-18T01:19:12+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "chips"
+      ],
+      "themes": [
+        "半導体・基盤"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "注意語あり・原文確認",
+      "reason": "輸出規制",
+      "summary": "見出しに「輸出規制」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "aa2f7840492c4017ee8db9d6",
+      "title": "デクセリアルズ－MSMUFGが投資判断引き下げ 光半導体事業の収益貢献に遅れ〔DZH 個別株情報〕(時事通信)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0pNV2ZhU2R0MTJ3YURFdXR6dXhmM1BoekpKdl9GT2xyMWgwcTFXZzJ0TXpYaHN5TDRsQkx6ODFEYk1wc0Vlc05LQUNubVVDVEpQaXY1aFFTV2NaRC1wal9OSkNMOElJbmNRZWdBd2M1c3I1dUkxQmdIb09xVDlZMkwzbUZUczg?oc=5",
+      "publisher": "Yahoo!ファイナンス",
+      "publisher_url": "https://finance.yahoo.co.jp",
+      "published_at": "2026-12-18T01:18:32+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "quantum"
+      ],
+      "themes": [
+        "量子・IOWN",
+        "半導体・基盤"
+      ],
+      "related_stocks": [
+        {
+          "code": "2782",
+          "name": "セリア",
+          "basis": "見出しに企業名",
+          "matched": "セリア"
+        }
+      ],
+      "official": false,
+      "priority": "重要",
+      "signal": "企業イベント・影響未評価",
+      "reason": "投資",
+      "summary": "見出しに「投資」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "a6903775880da9791c46e5ce",
+      "title": "アリババとテンセント、米国内データセンターの利用を検討―エヌビディア製チップ規制の抜け穴に",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wTHBTNzd5RWRNcGtHTDFHa3hZUHJFbXZYVno5TFZqVlN0d2pjbU5aR29pR3JPTkN4eU4tZ1h4a1VDdUVwalZoeUlNT2t6WXhRbVZnN3dsc3c2aE9XaGRMamRfRdIBaEFVX3lxTE1nMHMtVTJmT0NtREh1SzdNY3N4QjFkTXhtMUdUUm9kdVV3NGw2eVhCa2xpM3hJWHdDWVhxRkVHWmRDcS1mNXhXRFN1b1B3SGVKNHg4S2dDaVhwMW1tVXU5MzREWlE3cHpl?oc=5",
+      "publisher": "財経新聞",
+      "publisher_url": "https://www.zaikei.co.jp",
+      "published_at": "2026-12-18T01:18:03+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "chips"
+      ],
+      "themes": [
+        "半導体・基盤"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "bb02779d30796ae07a0ff8f5",
+      "title": "マイクロン、輸出規制・中国需要低迷が半導体需要圧迫 株価6％超安",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMFBaRDJjSE5oWDh3X0dkRDEzM1A1MHM2YzdXbmZKOGpaS0xFaWJwd2pDZ0x6aDBSbTVscWNCUzctcS1iRWYwVXZTTnN5cm5xRm1IUUNJQlBNdDJma0Z0YmRJdXZhUFF3b2ptTjQzNXp2Q3dPdlpyM05fMXVhNEdqdlh3d1E1Vm1Ic0VDOXg3M1JMUQ?oc=5",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "published_at": "2026-12-18T01:17:22+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "chips"
+      ],
+      "themes": [
+        "半導体・基盤"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "注意語あり・原文確認",
+      "reason": "輸出規制",
+      "summary": "見出しに「輸出規制」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "de8e412e5613b6680ea0f7c3",
+      "title": "ベビーカレンダーが業績上方修正好感し4日ぶり急反発",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92X0ExbkhvZnl5ckNoQ3o4ZDVRQlkxRnU2MHVfU1V0WThNRUNrRzhYXzNaNnVHdXRCNUFPMU9LNkljQ0I3WGtiSkdpTjBSVHVuRHY1OXhhdw?oc=5",
+      "publisher": "四季報オンライン",
+      "publisher_url": "https://shikiho.toyokeizai.net",
+      "published_at": "2026-12-18T01:11:05+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "corporate_events"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "上方修正",
+      "summary": "見出しに「上方修正」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "8ee99912d90c62f82127976b",
+      "title": "ノリタケが３日続伸、上限２２０万株の自社株買いを発表",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1yUzA0WjBQcDEyNC1ZdG9TU0ZhQkhJbWNHaE5zQVVhSzJpZldLN3A4UWxJc1Zkc3RxM0NnbTdGZWR6ek9CU1E?oc=5",
+      "publisher": "みんかぶ",
+      "publisher_url": "https://minkabu.jp",
+      "published_at": "2026-12-18T01:01:23+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "corporate_events"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "発表",
+      "summary": "見出しに「発表」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "f8a3e1df881011981edb3f86",
+      "title": "注目銘柄＞＝ＹＵＳＨＩＮ、受注底堅く自社株買い実施で需給妙味 (2026年12月18日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1haEhPZ2xyd0VLSC1JenlUaE5LQTQ0bk4xLTNpSEYtM0JtM2k1d0NqZXhBdXVUeVRwajdscnlwaGp3WU1zWm1XQnhEV095QmNpdE0wWExGanNkOHlLY3c?oc=5",
+      "publisher": "ライブドアニュース",
+      "publisher_url": "https://news.livedoor.com",
+      "published_at": "2026-12-18T01:00:05+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "corporate_events"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "受注",
+      "summary": "見出しに「受注」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "2e87e4d50643b0d95a25ab27",
+      "title": "アスクルが4日ぶり反発､2Q決算が黒字転換",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1peDBQUjl6TVIxU085RVJFWXRqRlRzS2hQeTBRNDdvMjBXSkY3cG40UWlyUnpMS3ZVQVVySTRjbm0tVVZGVEFXRnZIdnVNV0puSTI3ME9tcw?oc=5",
+      "publisher": "四季報オンライン",
+      "publisher_url": "https://shikiho.toyokeizai.net",
+      "published_at": "2026-12-18T00:44:45+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "corporate_events"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "決算",
+      "summary": "見出しに「決算」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "6676b886bbcb78d5b7c47413",
+      "title": "日本エマージェンシーアシスタンスが上方修正好感し5連騰",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hWXBxZzY1dWJjNHNzUkpzcy1DM3dXS1lPTkRsakhqZ2dWOWhrWi1ZSzRCOUNyUHB0dnhYaFVhRkNMbmVXRUxWMm05S0NuSndVNW10T2N2UQ?oc=5",
+      "publisher": "四季報オンライン",
+      "publisher_url": "https://shikiho.toyokeizai.net",
+      "published_at": "2026-12-18T00:30:05+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "corporate_events"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "上方修正",
+      "summary": "見出しに「上方修正」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "98e460d3109ccb20eeceade5",
+      "title": "米エヌビディア製AI半導体の中国への密輸、その実態と背景を解説",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95TFl6eC03QmFIcHFIVzQxTmtjV1B6ZE51X0ctWHprVTg4R3ZsWEVVMFRWblE1TWVhN0kxd253ZVFZNE44am5qLTFyal9JZnFxa1BKUUw3TVBDQjBhZ0JVTG1wQW5yLTQzOTlsM1h6T3ZqbjBRaUJZ?oc=5",
+      "publisher": "Bloomberg",
+      "publisher_url": "https://www.bloomberg.com",
+      "published_at": "2026-12-18T00:29:00+00:00",
+      "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "chips"
+      ],
+      "themes": [
+        "AI",
+        "半導体・基盤"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "9806390544d32e8f8f88ef0d",
+      "title": "バイナンス、量子コンピュータ対策の工程表を公表",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBrN3JXNlk1NWEwWTI3SUlNWkdUSWx4WHhuWXJxVHNJU2pTb2M5OUtrejI4WEZ0aTJYNnBseGs3dDJkdW8?oc=5",
+      "publisher": "CoinPost",
+      "publisher_url": "https://coinpost.jp",
+      "published_at": "2026-12-18T00:20:50+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "quantum"
+      ],
+      "themes": [
+        "量子・IOWN"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "f21ac964bef971a5b3c66a60",
+      "title": "【三浦工業株式会社】水銀フリー「UV-LED水殺菌装置」2.5 m³/hまでの小規模な水処理用途に適したコンパクトモデルの受注を開始！",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmRVdZSWxINFlabmZ0Y3hoN21lVDBibDVGN3c2b0VFbnZfQm03aWNYa1JtVzBleUI0Y2NrODBCNE1Za0VZZTVoWnNtWmhGejlqaGEtYzJZQWhfZ0E?oc=5",
+      "publisher": "朝日新聞",
+      "publisher_url": "https://www.asahi.com",
+      "published_at": "2026-12-17T23:59:48+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "companies-10"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [
+        {
+          "code": "4478",
+          "name": "フリー",
+          "basis": "見出しに企業名",
+          "matched": "フリー"
+        }
+      ],
+      "official": false,
+      "priority": "重要",
+      "signal": "企業イベント・影響未評価",
+      "reason": "受注",
+      "summary": "見出しに「受注」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "f8ae96c69f812778de03448e",
+      "title": "佐田志歩アナ、インサイダー疑惑を否定 楽待の決算発表前情報提供問題で声明「株式売買を行った事実ない」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BRVN4c01sQ3ZGcDRFVFlvRDMyb2VhU2lncWE4Nng3OFRiT2ZrSm5TQUpZRnItRzA1QUg5azA0aG5Pb2owcGpNOVFyNFZYVTRod0NYSVpPdVYzNXhObUpZZTJyV3o4UklETWdjbtIBckFVX3lxTE1fTGdMYnVHb3pGZ3Z3YmVKM19WZmVQWmo5amJRSjAzajB5Um1WTzVFMnZ4N2JRMk15VUtFaG95NlVsVjM1OF8yb0FOeXY0V3RkeWpJbnRVWFZOZ3RmUzNuS2tNOEZxaEx6SXhoZjd0V2xUZw?oc=5",
+      "publisher": "Infoseek",
+      "publisher_url": "https://news.infoseek.co.jp",
+      "published_at": "2026-12-17T23:49:44+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "companies-6"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "決算／発表",
+      "summary": "見出しに「決算・発表」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "d72e77690d1be926d374062f",
+      "title": "AWS と OpenAI が実現した、フロンティアモデル向けのより安全なトレーニング環境",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUV9LdjRQYS11SWJpd3I3R2U1SlhzYmN2Xzc3Nnk4aW1uMjA5dXBVRGI3dkVfdm9ySEVWUFF4cnpMeTBqRExneEc5a2JRWkZLQUd4UENsNzc2YmFrN2E3VXc5enFuRVdXcllOQ2NBNS11Z1Vra0JVX2xiMkhHM2ltWEg1UDZoNkpWdkxsNEtvVloxZzdCTUVSV0hNR2Z4bkpPblJCWlZPNldWWWtOTEVIM2NVSjdIUjgxTUc4?oc=5",
+      "publisher": "Amazon Web Services",
+      "publisher_url": "https://aws.amazon.com",
+      "published_at": "2026-12-17T23:48:33+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "ai"
+      ],
+      "themes": [
+        "AI"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "c9ee50abdb8b5658a4f49429",
+      "title": "アーム株大幅高、アンソロピックとの提携好感",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pR2UxZlozV2hSRExpX25UcV9FNDRtSzYxcUpMRUUweTRvVG84NzNTMlA2QmdwTGFKN2FIM0Rla2tHaVhqOFlzWVhhTnk5QQ?oc=5",
+      "publisher": "バロンズ・ダイジェスト",
+      "publisher_url": "https://barrons.jiji.com",
+      "published_at": "2026-12-17T23:32:12+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "corporate_events"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "提携",
+      "summary": "見出しに「提携」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "452fe1cee0edb83b55303351",
+      "title": "国家サイバー統括室、OpenAIとサイバーセキュリティに関する協力覚書を締結",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WRjdZejBfSEZKSjZXMmZmdGhWOG5FaXJFMDFWUXBTUzRKTXMyZEZZSHd6VWdaR2pnN01IdmF0eVYwdDJ2d084c0U0MDV5Q2VWbEJENW01aFBVQQ?oc=5",
+      "publisher": "JAPANSecuritySummit Update",
+      "publisher_url": "https://japansecuritysummit.org",
+      "published_at": "2026-12-17T23:03:57+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "ai"
+      ],
+      "themes": [
+        "AI"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
     {
       "id": "b95eb6ef65687e7426583cf9",
       "title": "22種類の注文書からWeb受注へ。約6,000点を扱うナゴミヤの卸ECは、どう変わってきたか",
@@ -222,7 +987,7 @@
       "publisher_url": "https://www.commercepick.com",
       "published_at": "2026-12-17T23:00:00+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-8"
       ],
@@ -244,7 +1009,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-17T22:36:00+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-7",
         "companies-9",
@@ -261,6 +1026,52 @@
       "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
     },
     {
+      "id": "9326de58b7b2b08c1d3436d0",
+      "title": "日経平均、米NVIDIA株急伸が追い風に（先読み株式相場）",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CbTJ0TXgtZnFoRVpCVjk2eW9GWXlINFEyZXBUdWRneHN4X0JnR2lESVJja3NsNG40aXJaRU9xdDNia3pvNUt2TEg1MlhybU1jZlB0ZHYwNGl6bEdBRlZEWC1kMjFteEd4Zmppaw?oc=5",
+      "publisher": "日本経済新聞",
+      "publisher_url": "https://www.nikkei.com",
+      "published_at": "2026-12-17T22:30:00+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "ai"
+      ],
+      "themes": [
+        "半導体・基盤"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "8318a1e735009db75eb7eca2",
+      "title": "米AI半導体株が急反発、マイクロンは好決算でも時間外下落 ― AI投資の実需と市場の期待 – World News Daily",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BblR6cGZZeE5KNkJmdkJMNkNaNERaR21ESzRkVEVCSkIwTjdSdXM3ZTRRODg3eHZoSk1F?oc=5",
+      "publisher": "Howl.Link",
+      "publisher_url": "https://t.co",
+      "published_at": "2026-12-17T22:29:11+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "chips"
+      ],
+      "themes": [
+        "AI",
+        "半導体・基盤",
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "決算／投資",
+      "summary": "見出しに「決算・投資」。発表内容と対象範囲を原文で確認。"
+    },
+    {
       "id": "8041e43cffe17a828945229f",
       "title": "ベルテクスなど、12月17日の自社株買い発表(フィスコ)",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQlB0enpJTDQ2MVZEcmhyaktZaVdKclhwUlB0OVNxLW91OEZJeVFHR01JVmFJZGxxOHlNSVQtTjhRVHZrZHo4d1c1T2dJWlllVnNLU2tBdU1RZi1XdGFXbk5yWnFLZVdqTWEycG96MGdxZU55cWVsVEJVNXZSV0gyYlYtNXIyTk0?oc=5",
@@ -268,7 +1079,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T22:17:36+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -290,7 +1101,7 @@
       "publisher_url": "https://kn.itmedia.co.jp",
       "published_at": "2026-12-17T22:00:00+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -312,7 +1123,7 @@
       "publisher_url": "https://shikiho.toyokeizai.net",
       "published_at": "2026-12-17T22:00:00+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -334,7 +1145,7 @@
       "publisher_url": "https://shikiho.toyokeizai.net",
       "published_at": "2026-12-17T22:00:00+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-9"
       ],
@@ -349,14 +1160,36 @@
       "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
     },
     {
+      "id": "e2a07edbeda6869482d876bc",
+      "title": "NVIDIA疑惑、米商務長官「私を責めるのは不公平」 政権の身内に矛先",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pTXAzblYxTDhQOF9PdVJlWHpMOFVOS1BTMXZic2RhcGRydTN0amZIbXdzUThKWXotT25Ja2ZNbXpwSENDS3Ffc19TTHA2ODB5RzNkQVBranAydzQwQ3ZqbTFCdkNicW41OEtMRQ?oc=5",
+      "publisher": "日本経済新聞",
+      "publisher_url": "https://www.nikkei.com",
+      "published_at": "2026-12-17T21:34:14+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "ai"
+      ],
+      "themes": [
+        "半導体・基盤"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
       "id": "778599a808bd9a08eff57978",
       "title": "フリーアナウンサーがインサイダー疑惑否定 動画公開企業は「決算発表前」の収録認め謝罪",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT280QVJVQmpGY2gwdFhLQ3FQbEItbGNKeUQ1RnpSVHJBVEJSX1RxSDRqNm9BRGkxcFkzQnJuNWtidnl5a3l5ZG1OUHBvaFdtM0tDcmlZTTlqZmhVRUp3c1Y1c1NjckFLWk4yNnZMVVVFVjRRcXc5ZF9LNzRvUHc4X1JLOGUxQjc4cWNOdjRnOWd5RXlsZ2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ21SRGF4dFUyYW54OHd0QjgzNW5fRW9PUlEwdGdncnZVVTM3ZHJueUZ4X29nbmp4LVhmaFA1LWRuZFVzdUdFX1FzcnlES2R5bmk1dkNUbk5FREZhWGlENjRzenFxclFqWllNalpDY0tEbThRWC1pM3Q5b0h5UXhXOXQ1clc4ZkxZejItRl93VlRsbkFSMGc?oc=5",
       "publisher": "日刊スポーツ",
       "publisher_url": "https://www.nikkansports.com",
-      "published_at": "2026-12-17T21:27:49+00:00",
+      "published_at": "2026-12-17T21:27:44+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-10"
       ],
@@ -385,7 +1218,7 @@
       "publisher_url": "https://www.sbbit.jp",
       "published_at": "2026-12-17T21:20:00+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -414,7 +1247,7 @@
       "publisher_url": "https://www.chiba-tv.com",
       "published_at": "2026-12-17T21:12:32+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -436,7 +1269,7 @@
       "publisher_url": "https://article.auone.jp",
       "published_at": "2026-12-17T21:12:26+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -458,7 +1291,7 @@
       "publisher_url": "https://jp.beincrypto.com",
       "published_at": "2026-12-17T21:03:55+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -509,7 +1342,7 @@
       "publisher_url": "https://shikiho.toyokeizai.net",
       "published_at": "2026-12-17T21:00:00+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -524,6 +1357,87 @@
       "summary": "見出しに「上方修正」。発表内容と対象範囲を原文で確認。"
     },
     {
+      "id": "9d4146f58a370346800c1155",
+      "title": "フリーアナウンサーがインサイダー疑惑否定 動画公開企業は「決算発表前」の収録認め謝罪 (日刊スポーツ)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjlDS3lkN2l0eEstMXBlNDZTX2lHUU5mNWxfaFltOVhkUEdMUlVzdnNUZEN3OVFaMDVrRGJka2I1VjdGblhaT2ZKc051WUlRU3BFSThqVDF5RTB2R2NjMVhiWmdPVzRSNXBzR19MSGc5LVdSTTBNck5NU184bThtRnRZVk1xY2R6bWhGdzF3?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "published_at": "2026-12-17T20:55:01+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "companies-10"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [
+        {
+          "code": "4478",
+          "name": "フリー",
+          "basis": "見出しに企業名",
+          "matched": "フリー"
+        }
+      ],
+      "official": false,
+      "priority": "重要",
+      "signal": "企業イベント・影響未評価",
+      "reason": "決算／発表",
+      "summary": "見出しに「決算・発表」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "6f4cd850093dc9aa44d99d40",
+      "title": "NVIDIAの80兆円融資支援が再始動 初案件はアンソロピックと協議",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94dm1VLWZBRVQwZkc1RDlXUDNib2ZkLV90LWVrOVFKVEN2M215bk4yZXktLXkxZm9DdXA1SXpiTFRfakVPVU5QeDFMYWJUbEdIZzcyenpheFg0U0VraHJ4YVB4eVFvUEZ1N3BmTQ?oc=5",
+      "publisher": "日本経済新聞",
+      "publisher_url": "https://www.nikkei.com",
+      "published_at": "2026-12-17T20:11:38+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "ai"
+      ],
+      "themes": [
+        "半導体・基盤"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "028355ebe742806cc5c2ffbf",
+      "title": "深層断面／日立・ファナック協業 製造現場にフィジカルAI",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43NnhBTTBLT2F2WlFHa1pvWEtRUERVamJ6dWpUdlBnSnVlSVhNX2hHeUp3NEJNR1pBRFFnZzF2ZWl5Rk5MZzlhU2xUOFZsb0JsVXkxS1A2Ml8?oc=5",
+      "publisher": "日刊工業新聞",
+      "publisher_url": "https://www.nikkan.co.jp",
+      "published_at": "2026-12-17T20:00:00+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "companies-3"
+      ],
+      "themes": [
+        "AI",
+        "ロボット"
+      ],
+      "related_stocks": [
+        {
+          "code": "6954",
+          "name": "ファナック",
+          "basis": "見出しに企業名",
+          "matched": "ファナック"
+        }
+      ],
+      "official": false,
+      "priority": "注目",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
       "id": "4064ba75d8b365f17d04dc85",
       "title": "ヴィレッジヴァンガード「丸得基地」フリーゲーム『ZENO』コラボグッズ｜天使と悪魔姿の描きおろし全9種をオンライン受注販売",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02Z2g4NWs4YkpPRi15dXRNMVhlbmo1aHRPQ2Q0X1R1MTI1WnNsbkNreUg2cXNSUm1CWktjSzdZMVF6UDRkeWlORm1TR004YU9DekVVNkRFZ05tYVNBbjZZ?oc=5",
@@ -531,7 +1445,7 @@
       "publisher_url": "https://news.livedoor.com",
       "published_at": "2026-12-17T19:48:16+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-10"
       ],
@@ -560,7 +1474,7 @@
       "publisher_url": "https://diamond.jp",
       "published_at": "2026-12-17T19:15:00+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -589,7 +1503,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-17T19:04:00+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-10"
       ],
@@ -618,7 +1532,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-17T18:54:33+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-10"
       ],
@@ -664,12 +1578,12 @@
     {
       "id": "e296f810689d29cc963425f6",
       "title": "クリプタクト、耐量子計算機暗号の鍵交換を導入。将来の解読リスクに備え通信を保護",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkZVJMOHUtQWxpZE5UXzVjUUZIeWVYMTNzMWVSOVhFMi1sa2RsQ1VCQXNOdktSWkpnS3laUDhqN1k3bm82eEVaaGRKaDZ0MHV6QWZmOXprWTFqdHV1cHJiLXNrTTFjbm9za1lFbUdaOHQ2R1k?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uRTViRmY2VWZKbnYybVFWOThuUTV5NGRVSEhwZ1cyLVZ4dHVjQ2V0WHc3NUNmcWJndmJiNllNR0NfQVZiUVQzTXVrdHV0bVRreHFJaVhmVzluT1FkTVE0MnIzWHJRRzN6bVJmbVJCZkN1blFIZWc?oc=5",
       "publisher": "ニコニコニュース",
       "publisher_url": "https://news.nicovideo.jp",
       "published_at": "2026-12-17T18:21:36+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -691,7 +1605,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T18:05:31+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3"
       ],
@@ -720,7 +1634,7 @@
       "publisher_url": "https://news.livedoor.com",
       "published_at": "2026-12-17T18:00:01+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-6"
       ],
@@ -765,6 +1679,29 @@
       "summary": "見出しに「輸出規制」。発表内容と対象範囲を原文で確認。"
     },
     {
+      "id": "894bc476a6a785ef756add6b",
+      "title": "ラトニック商務長官、AI半導体輸出規制の執行を強く擁護－上院公聴会",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tZ2kwVjRSOXZCWVZBbGNWUlM3SEg0ZV9BdmdGRE1SNGdGWl9QcnZqVVdXUkE4MHJyTk9fWURBMGNtOFFpUTM0YXpsX3hEUktPczQ3ZmFrMWpmUE0xZWRHa01rNlNKSWFka18wN3RkZXozMktEMk80?oc=5",
+      "publisher": "Bloomberg",
+      "publisher_url": "https://www.bloomberg.com",
+      "published_at": "2026-12-17T17:27:19+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "chips"
+      ],
+      "themes": [
+        "AI",
+        "半導体・基盤"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "注意語あり・原文確認",
+      "reason": "輸出規制",
+      "summary": "見出しに「輸出規制」。発表内容と対象範囲を原文で確認。"
+    },
+    {
       "id": "3c1e42d6d56de06eade7153a",
       "title": "米キャーマックス、中古車販売13%増で利益が予想上回る 自社株買い再開",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoa3o2amZONW9DcEszajZMYnNaa2FNZTgwdkdoclNQOGUzekU2R1JLeTF2N0tYYlFSNjZLQU5WUHl3bHlMVnZkN3dWekViSlcxaWprbGp2TXhmWFNYamlWaGlYTkU1WGN4Y0V1bE50R3BDR2pM?oc=5",
@@ -772,7 +1709,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-17T17:09:51+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-9"
       ],
@@ -810,6 +1747,28 @@
       "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
     },
     {
+      "id": "988ae6092ce146f028a8f078",
+      "title": "【パリ日本文化会館】アニメ監督が語る！生成AIと制作現場のリアル、そしてアニメーションの未来",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJek5nT1IySFlGRGNtY3NNcHRaenEwX21xclhQMVBiVS1BYzRYVVItX1ByeTlnbXdCb0ZRUk84aFh3a1AyZlBGRU12cHcwSUVTdDJ2NWxkbi1qYmVMNmc?oc=5",
+      "publisher": "在仏日本人会",
+      "publisher_url": "https://zaifutsunihonjinkai.fr",
+      "published_at": "2026-12-17T16:09:53+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "ai"
+      ],
+      "themes": [
+        "AI"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
       "id": "f33b78c43bf4094bf4ae8304",
       "title": "インベスター・ホールディング株、68万5000株の自社株買い計画発表で3%上昇",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zal9IOVJvRGdGWHhQSnBsb1RQQnp5SUpydXUyRWN0c3pidlI3NW44Tkh4MVlnVzNxOTV6QXktd3Nudjh6ajJYbWZZTnllTWJZaHFBMEc5WDBjdEx3X08taUZpT1RoMUtYRkZtMldoWVo?oc=5",
@@ -817,7 +1776,7 @@
       "publisher_url": "https://jp.investing.com",
       "published_at": "2026-12-17T15:43:00+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -839,7 +1798,7 @@
       "publisher_url": "https://s.kabutan.jp",
       "published_at": "2026-12-17T15:33:00+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -861,7 +1820,7 @@
       "publisher_url": "https://fx.minkabu.jp",
       "published_at": "2026-12-17T15:27:50+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -874,6 +1833,28 @@
       "signal": "企業イベント・影響未評価",
       "reason": "発表",
       "summary": "見出しに「発表」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "cf021e772de98cc34c530fcd",
+      "title": "ChatGPTに打ち明けた秘密はどこへ、個人情報蓄積で問われるOpenAIの広告戦略",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13YnRxS19KYV9Fa1lqN3dDYnVDSXpiQVB1NDZGTkJoaGdEUGFxekJqWkkxRFYyUWhKRzFPZDNWeG5aU1ljWERmY0xNTXR5czR5WkFxVXpkdVpIMHNUb3BXUS1MNDkyTUNWUVNPZTZjcm0zY184ZHRn?oc=5",
+      "publisher": "Bloomberg",
+      "publisher_url": "https://www.bloomberg.com",
+      "published_at": "2026-12-17T15:21:47+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "ai"
+      ],
+      "themes": [
+        "AI"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
     },
     {
       "id": "09a285f70a22a82be05d8997",
@@ -883,7 +1864,7 @@
       "publisher_url": "https://jp.beincrypto.com",
       "published_at": "2026-12-17T15:16:19+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -898,6 +1879,28 @@
       "summary": "見出しに「発表」。発表内容と対象範囲を原文で確認。"
     },
     {
+      "id": "290243058907576f41eca258",
+      "title": "国産ＡＩ半導体、政府が27年に510億円投資",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5XbjN4SW8wU2lPTjNSR1NwZGNUeGVPck4wblhYUkl6N1FHVVVvRi1kcmY0NGE3U0RJcEhzSUI3S0t3dGllNGc?oc=5",
+      "publisher": "NNAアジア",
+      "publisher_url": "https://www.nna.jp",
+      "published_at": "2026-12-17T15:06:51+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "chips"
+      ],
+      "themes": [
+        "半導体・基盤"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "投資",
+      "summary": "見出しに「投資」。発表内容と対象範囲を原文で確認。"
+    },
+    {
       "id": "561bdf7f623574a0b3d62b29",
       "title": "ルトニック氏、AI半導体の輸出規制を擁護 上院議員らは規制の執行強化を要求",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQjByTXRTMlhGTEFZVy1hQ1lsWWswRXV4YzdycU1YTDRXV1hhOWhiN01tMm9hTlJVTHBad1RJNEU4VXkxSUhpX0JsVXB5Q1ZTV2x3WGVWTnJiUFhPZEZXYlJ0RFRGaUNndkpQYlJNd0lyV1FrVUF6M25yenA0TXFVU1RqNXFOOUg3UXRYYkJhMGxRcDdvVkJOemVKOA?oc=5",
@@ -905,7 +1908,7 @@
       "publisher_url": "https://www.unite.ai",
       "published_at": "2026-12-17T14:55:04+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -928,7 +1931,7 @@
       "publisher_url": "https://www2.jpx.co.jp",
       "published_at": "2026-12-17T14:28:13+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "official_disclosures"
       ],
@@ -950,7 +1953,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-17T14:25:00+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -1003,13 +2006,35 @@
       "publisher_url": "https://www.zaikei.co.jp",
       "published_at": "2026-12-17T13:44:09+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
       "themes": [
         "AI",
         "半導体・基盤"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "931e5885184d9213070b53bb",
+      "title": "竹田綜合病院、電子カルテと「ユビー生成AI」連携 入退院支援の書類作成を効率化",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RU05aM3RCRWl4UkNCd2M3aEdSMVhhQzE5WkZqbC14TDREYnhYbXJVZG9mYXB0OGY1blp6ckdVcW92SkJNblVDTVM5V19oeDhGU3NNMTJ5aUtpQQ?oc=5",
+      "publisher": "医療テックニュース",
+      "publisher_url": "https://medicaltech-news.com",
+      "published_at": "2026-12-17T13:32:09+00:00",
+      "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "ai"
+      ],
+      "themes": [
+        "AI"
       ],
       "related_stocks": [],
       "official": false,
@@ -1070,7 +2095,7 @@
       "publisher_url": "https://www.kyoto-np.co.jp",
       "published_at": "2026-12-17T12:23:18+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-6"
       ],
@@ -1092,7 +2117,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-17T12:14:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-14"
       ],
@@ -1121,7 +2146,7 @@
       "publisher_url": "https://limo.media",
       "published_at": "2026-12-17T12:10:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-2"
       ],
@@ -1150,7 +2175,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T11:43:33+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -1194,7 +2219,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T11:38:46+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-1"
       ],
@@ -1223,7 +2248,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-17T11:04:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-14"
       ],
@@ -1275,7 +2300,7 @@
       "publisher_url": "https://getaiworkforce.com",
       "published_at": "2026-12-17T10:48:13+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -1297,7 +2322,7 @@
       "publisher_url": "https://newsdig.tbs.co.jp",
       "published_at": "2026-12-17T10:37:35+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-12"
       ],
@@ -1376,7 +2401,7 @@
       "publisher_url": "https://news.infoseek.co.jp",
       "published_at": "2026-12-17T10:21:01+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -1398,7 +2423,7 @@
       "publisher_url": "https://s.kabutan.jp",
       "published_at": "2026-12-17T10:20:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -1413,28 +2438,6 @@
       "summary": "見出しに「発表」。発表内容と対象範囲を原文で確認。"
     },
     {
-      "id": "931e5885184d9213070b53bb",
-      "title": "竹田綜合病院、電子カルテと「ユビー生成AI」連携 入退院支援の書類作成を効率化",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RU05aM3RCRWl4UkNCd2M3aEdSMVhhQzE5WkZqbC14TDREYnhYbXJVZG9mYXB0OGY1blp6ckdVcW92SkJNblVDTVM5V19oeDhGU3NNMTJ5aUtpQQ?oc=5",
-      "publisher": "医療テックニュース",
-      "publisher_url": "https://medicaltech-news.com",
-      "published_at": "2026-12-17T10:18:45+00:00",
-      "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "source_ids": [
-        "ai"
-      ],
-      "themes": [
-        "AI"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
       "id": "e399be58b56a4b21be77c200",
       "title": "NTT西日本、大学の証明書12万人分が漏洩 9大学で不正アクセス被害",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKTGwtc1N0WUMzaGJHSVdFalhfVThuRkZRcGt2SGRmRDlmdmNET0p0R3ZTLXEtdXBMekFKZHBzZlpGV2ZjWDdPd2Jna1QteFNfaTFNUlFWaWpYSTM2X185d3VkOXZhaDhUMlh0RA?oc=5",
@@ -1442,7 +2445,7 @@
       "publisher_url": "https://www.nikkei.com",
       "published_at": "2026-12-17T10:08:32+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-1"
       ],
@@ -1471,7 +2474,7 @@
       "publisher_url": "https://youtu.be",
       "published_at": "2026-12-17T09:59:48+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-5"
       ],
@@ -1522,7 +2525,7 @@
       "publisher_url": "https://www.nikkei.com",
       "published_at": "2026-12-17T09:41:07+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -1544,7 +2547,7 @@
       "publisher_url": "https://youtu.be",
       "published_at": "2026-12-17T09:31:11+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-7"
       ],
@@ -1595,7 +2598,7 @@
       "publisher_url": "https://www.fnn.jp",
       "published_at": "2026-12-17T09:28:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-1"
       ],
@@ -1624,7 +2627,7 @@
       "publisher_url": "https://www.ctc-g.co.jp",
       "published_at": "2026-12-17T09:18:49+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -1646,7 +2649,7 @@
       "publisher_url": "https://www.sankei.com",
       "published_at": "2026-12-17T09:16:22+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-1"
       ],
@@ -1697,7 +2700,7 @@
       "publisher_url": "https://news.nicovideo.jp",
       "published_at": "2026-12-17T09:00:33+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-9"
       ],
@@ -1726,7 +2729,7 @@
       "publisher_url": "https://www.viet-jo.com",
       "published_at": "2026-12-17T09:00:00+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -1748,7 +2751,7 @@
       "publisher_url": "https://www2.jpx.co.jp",
       "published_at": "2026-12-17T08:53:39+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T15:42:51.613758+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "official_disclosures"
       ],
@@ -1814,7 +2817,7 @@
       "publisher_url": "https://www.vietnam.vn",
       "published_at": "2026-12-17T08:35:10+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-8"
       ],
@@ -1836,7 +2839,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-17T08:35:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -1858,7 +2861,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T08:27:34+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -1903,7 +2906,7 @@
       "publisher_url": "https://kabutan.jp",
       "published_at": "2026-12-17T08:15:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -1925,7 +2928,7 @@
       "publisher_url": "https://s.kabutan.jp",
       "published_at": "2026-12-17T08:15:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -1947,7 +2950,7 @@
       "publisher_url": "https://www2.jpx.co.jp",
       "published_at": "2026-12-17T08:07:23+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "official_disclosures"
       ],
@@ -1969,7 +2972,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T08:01:08+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -1991,7 +2994,7 @@
       "publisher_url": "https://kabutan.jp",
       "published_at": "2026-12-17T08:00:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -2013,7 +3016,7 @@
       "publisher_url": "https://strainer.jp",
       "published_at": "2026-12-17T08:00:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips",
         "companies-14"
@@ -2038,6 +3041,28 @@
       "summary": "見出しに「受注」。発表内容と対象範囲を原文で確認。"
     },
     {
+      "id": "6a9159fa2150af33022c760e",
+      "title": "OpenAIの報告書で判明、ヘビーユーザーが水と電力の平均消費量を押し上げている",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8ybTFXZkpXSHBDTkt3N0ZlLXZxQXZiSkV6VDdnWkhybDUyYVJVM3pvQU9HSXZpT2JkQzN1VU1zdWNheU5ZVHhJVWk0UUlwanJnNjZMejBHTUN6cGxGYllYUGxLOXRrUlFzSmNUdnZaNHd6UEk?oc=5",
+      "publisher": "WIRED.jp",
+      "publisher_url": "https://wired.jp",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "ai"
+      ],
+      "themes": [
+        "AI"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
       "id": "4fb04bbf738da2a9c82af347",
       "title": "三菱自「パジェロ」7年ぶり国内復活、世界受注1万3千台で目標超え",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hR0dZNzlpbjhhNGx5Tm5EOGtnSTdEbG5XdHFaSXQ3SUdoal9OT09HVFdrN2l2VGYwNTc0T0pkeHB2dm91Qkh6NjRZMzhkUlNnVEV6c3VQdHlQVGhEZE1RLVY3dmdmZFh1V18wTXRGNWtVT3lf?oc=5",
@@ -2045,7 +3070,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-17T07:55:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-2"
       ],
@@ -2067,7 +3092,7 @@
       "publisher_url": "https://topics.smt.docomo.ne.jp",
       "published_at": "2026-12-17T07:52:00+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-1"
       ],
@@ -2111,7 +3136,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T07:40:45+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -2133,7 +3158,7 @@
       "publisher_url": "https://kabutan.jp",
       "published_at": "2026-12-17T07:40:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -2155,7 +3180,7 @@
       "publisher_url": "https://jpn.nec.com",
       "published_at": "2026-12-17T07:32:49+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "official"
       ],
@@ -2177,7 +3202,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T07:30:53+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -2194,12 +3219,12 @@
     {
       "id": "f3b35cf13372662c6007ffab",
       "title": "イノバセル、今期経常を赤字縮小に上方修正",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zYTRVZW5vc2ItU0pVSUdMWDVSWko3ejBwV3c2d1dfa2dUZF9hcUduTFVLRXZsenRubDgtd3lkcldTVFRVUk83a3JwU2ZnS0tveU9OVWNTNkJvUm9rYk8xLWd3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PeUJPTGhfQUlHeERkYkJyQnRwd3UwenV6b1FSNVplRXhvRkJURHpQV3d2Q01qY2w4ZUloY29vaDZiZE1DM1RrdEFDZVB3NnliNmc?oc=5",
       "publisher": "株探",
       "publisher_url": "https://kabutan.jp",
       "published_at": "2026-12-17T07:30:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -2221,7 +3246,7 @@
       "publisher_url": "https://shikiho.toyokeizai.net",
       "published_at": "2026-12-17T07:30:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3"
       ],
@@ -2243,7 +3268,7 @@
       "publisher_url": "https://www.tradingview.com",
       "published_at": "2026-12-17T07:23:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-10"
       ],
@@ -2272,7 +3297,7 @@
       "publisher_url": "https://news.livedoor.com",
       "published_at": "2026-12-17T07:21:22+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -2294,7 +3319,7 @@
       "publisher_url": "https://news.mynavi.jp",
       "published_at": "2026-12-17T07:21:22+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -2316,7 +3341,7 @@
       "publisher_url": "https://news.livedoor.com",
       "published_at": "2026-12-17T07:21:22+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -2382,7 +3407,7 @@
       "publisher_url": "https://www.bloomberg.com",
       "published_at": "2026-12-17T07:07:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -2404,7 +3429,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T06:54:51+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-8"
       ],
@@ -2433,7 +3458,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T06:48:44+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -2462,7 +3487,7 @@
       "publisher_url": "https://kabutan.jp",
       "published_at": "2026-12-17T06:48:02+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -2522,7 +3547,7 @@
       "publisher_url": "https://ashu-chinastatistics.com",
       "published_at": "2026-12-17T06:47:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -2576,7 +3601,7 @@
       "publisher_url": "https://quantumbusinessmagazine.com",
       "published_at": "2026-12-17T06:44:44+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -2598,7 +3623,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T06:35:41+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -2620,7 +3645,7 @@
       "publisher_url": "https://kabutan.jp",
       "published_at": "2026-12-17T06:35:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -2642,7 +3667,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T06:31:09+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -2664,7 +3689,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T06:31:09+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -2686,7 +3711,7 @@
       "publisher_url": "https://kabutan.jp",
       "published_at": "2026-12-17T06:30:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -2708,7 +3733,7 @@
       "publisher_url": "https://kabutan.jp",
       "published_at": "2026-12-17T06:30:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3"
       ],
@@ -2730,7 +3755,7 @@
       "publisher_url": "https://thebridge.jp",
       "published_at": "2026-12-17T06:29:21+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -2752,7 +3777,7 @@
       "publisher_url": "https://thebridge.jp",
       "published_at": "2026-12-17T06:28:24+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -2769,12 +3794,12 @@
     {
       "id": "7a380f5b44e49dcd446fdc13",
       "title": "高コストでも投資が続く日本のデータセンター市場、その成長を支える競争力とは",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MT245bTctYUxxR2FBR3UwX1lFUTNuTmxHbHBrRUpIM21nRGs5YmcxSG9VTU9JaXhxS3JvVm11ejBzZkhIQ3doaTRpajRZZnhZZXA4QkRnSmdpM052SGtiRTg0LWpxQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hMHk0TV92T2pwUUNfeVVtRkVCaTFhZmhhTjA0QzY4SjN1TXNCUUpYZEtDRlNhcDhEeU1qNDlsRTFxbk0wclI4czVrLTBtY2x3NlBRMFljZ0U4Q3ZMTUItTENUMGlCdEFa?oc=5",
       "publisher": "ニコニコニュース",
       "publisher_url": "https://news.nicovideo.jp",
       "published_at": "2026-12-17T06:09:34+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T08:57:18.598999+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -2818,7 +3843,7 @@
       "publisher_url": "https://www.nikkei.com",
       "published_at": "2026-12-17T06:05:40+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -2840,7 +3865,7 @@
       "publisher_url": "https://kabutan.jp",
       "published_at": "2026-12-17T06:00:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3"
       ],
@@ -2862,7 +3887,7 @@
       "publisher_url": "https://minkabu.jp",
       "published_at": "2026-12-17T05:50:45+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-6"
       ],
@@ -2884,7 +3909,7 @@
       "publisher_url": "https://news.infoseek.co.jp",
       "published_at": "2026-12-17T05:50:41+00:00",
       "first_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-1"
       ],
@@ -2930,7 +3955,7 @@
       "publisher_url": "https://kabu.bridge-salon.jp",
       "published_at": "2026-12-17T05:49:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3"
       ],
@@ -2960,7 +3985,7 @@
       "publisher_url": "https://businessnetwork.jp",
       "published_at": "2026-12-17T05:41:37+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-8"
       ],
@@ -2983,7 +4008,7 @@
       "publisher_url": "https://media.monex.co.jp",
       "published_at": "2026-12-17T05:40:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -3029,7 +4054,7 @@
       "publisher_url": "https://t.co",
       "published_at": "2026-12-17T05:07:39+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3",
         "robotics"
@@ -3053,37 +4078,14 @@
       "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
     },
     {
-      "id": "98e460d3109ccb20eeceade5",
-      "title": "米エヌビディア製AI半導体の中国への密輸、その実態と背景を解説",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95TFl6eC03QmFIcHFIVzQxTmtjV1B6ZE51X0ctWHprVTg4R3ZsWEVVMFRWblE1TWVhN0kxd253ZVFZNE44am5qLTFyal9JZnFxa1BKUUw3TVBDQjBhZ0JVTG1wQW5yLTQzOTlsM1h6T3ZqbjBRaUJZ?oc=5",
-      "publisher": "Bloomberg",
-      "publisher_url": "https://www.bloomberg.com",
-      "published_at": "2026-12-17T05:01:00+00:00",
-      "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "source_ids": [
-        "chips"
-      ],
-      "themes": [
-        "AI",
-        "半導体・基盤"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
       "id": "e2bbe613530df5016ff2bdbe",
       "title": "米エヌビディア製AI半導体の中国への密輸、その実態と背景を解説",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95TFl6eC03QmFIcHFIVzQxTmtjV1B6ZE51X0ctWHprVTg4R3ZsWEVVMFRWblE1TWVhN0kxd253ZVFZNE44am5qLTFyal9JZnFxa1BKUUw3TVBDQjBhZ0JVTG1wQW5yLTQzOTlsM1h6T3ZqbjBRaUJZ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeDBKRk9JclRSY1YtbEU3OV85VDJhYlpsYk1fNjdhc0Q0cW5fVGRRSnNlT2JOS09YVmhVc0MyUUZFTVVNUkgwREpid1VJbnd2bVE0QkNTZnFSY0dHT2FVZ2tGNEVpTkREOGRIUjdjNGdEQVdJSjQzM2NkcExJRWpadE1WUXRQX3NVVWN1SEpsaw?oc=5",
       "publisher": "Bloomberg.com",
       "publisher_url": "https://www.bloomberg.com",
       "published_at": "2026-12-17T05:01:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -3106,7 +4108,7 @@
       "publisher_url": "https://biz.chosun.com",
       "published_at": "2026-12-17T04:58:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -3150,7 +4152,7 @@
       "publisher_url": "https://dc.watch.impress.co.jp",
       "published_at": "2026-12-17T04:52:23+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -3172,7 +4174,7 @@
       "publisher_url": "https://news.nicovideo.jp",
       "published_at": "2026-12-17T04:51:16+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -3194,7 +4196,7 @@
       "publisher_url": "https://news.yahoo.co.jp",
       "published_at": "2026-12-17T04:30:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -3216,7 +4218,7 @@
       "publisher_url": "https://jioinc.jp",
       "published_at": "2026-12-17T04:09:12+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-10"
       ],
@@ -3245,7 +4247,7 @@
       "publisher_url": "https://s.kabutan.jp",
       "published_at": "2026-12-17T04:01:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -3296,7 +4298,7 @@
       "publisher_url": "https://news.livedoor.com",
       "published_at": "2026-12-17T04:00:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -3325,7 +4327,7 @@
       "publisher_url": "https://www.atpress.ne.jp",
       "published_at": "2026-12-17T04:00:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-6"
       ],
@@ -3354,7 +4356,7 @@
       "publisher_url": "https://www.dreamnews.jp",
       "published_at": "2026-12-17T04:00:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -3383,7 +4385,7 @@
       "publisher_url": "https://xtech.nikkei.com",
       "published_at": "2026-12-17T04:00:00+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -3412,7 +4414,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-17T03:59:35+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -3434,7 +4436,7 @@
       "publisher_url": "https://ascii.jp",
       "published_at": "2026-12-17T03:50:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-7"
       ],
@@ -3478,7 +4480,7 @@
       "publisher_url": "https://news.yahoo.co.jp",
       "published_at": "2026-12-17T03:35:09+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -3500,7 +4502,7 @@
       "publisher_url": "https://robotstart.info",
       "published_at": "2026-12-17T03:35:02+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -3523,7 +4525,7 @@
       "publisher_url": "https://www.chosun.com",
       "published_at": "2026-12-17T03:32:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -3546,7 +4548,7 @@
       "publisher_url": "https://events.nikkeibp.co.jp",
       "published_at": "2026-12-17T03:19:42+00:00",
       "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -3612,7 +4614,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-17T03:05:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -3635,7 +4637,7 @@
       "publisher_url": "https://www.moomoo.com",
       "published_at": "2026-12-17T02:54:01+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-9"
       ],
@@ -3671,7 +4673,7 @@
       "publisher_url": "https://www.cao.go.jp",
       "published_at": "2026-12-17T02:52:03+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -3706,7 +4708,7 @@
       "publisher_url": "https://www.jpx.co.jp",
       "published_at": "2026-12-17T02:51:45+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "official_disclosures"
       ],
@@ -3780,7 +4782,7 @@
       "publisher_url": "https://www.chosunonline.com",
       "published_at": "2026-12-17T02:45:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -3803,7 +4805,7 @@
       "publisher_url": "https://news.yahoo.co.jp",
       "published_at": "2026-12-17T02:45:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -3826,7 +4828,29 @@
       "publisher_url": "https://news.yahoo.co.jp",
       "published_at": "2026-12-17T02:43:27+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "chips"
+      ],
+      "themes": [
+        "半導体・基盤"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "d396f1ab27ccfc0b531dc386",
+      "title": "アングル：中国企業、ＡＩ半導体確保へ規制の抜け穴探る 米国とのいたちごっこ（ロイター）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94eUVVZVhvSW5uUGRUbGtWNEQ4WXdsa2ltakM1THY0NVI5VGJNUUZmZUt2X2w0TDhPVGJld2psUmUxNG9yMVRWZ0N6a1lPOHcwSWFqekdjOHEydHdNNExRNUdmeG5nMy1RUVNRTWZvS1lDMGMwVEd1OG5zQTd5SHM?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "published_at": "2026-12-17T02:43:27+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -3892,7 +4916,7 @@
       "publisher_url": "https://www.gdm.or.jp",
       "published_at": "2026-12-17T02:39:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -3915,7 +4939,7 @@
       "publisher_url": "https://news.yahoo.co.jp",
       "published_at": "2026-12-17T02:36:14+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -3937,7 +4961,7 @@
       "publisher_url": "https://www.nikkei.com",
       "published_at": "2026-12-17T02:33:41+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -3959,7 +4983,7 @@
       "publisher_url": "https://news.yahoo.co.jp",
       "published_at": "2026-12-17T02:31:20+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -3988,7 +5012,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T02:30:15+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -4017,7 +5041,7 @@
       "publisher_url": "https://kabutan.jp",
       "published_at": "2026-12-17T02:30:00+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3",
         "corporate_events"
@@ -4040,7 +5064,7 @@
       "publisher_url": "https://jp.investing.com",
       "published_at": "2026-12-17T02:30:00+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-7"
       ],
@@ -4069,7 +5093,7 @@
       "publisher_url": "https://www.yomiuri.co.jp",
       "published_at": "2026-12-17T02:30:00+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -4098,7 +5122,7 @@
       "publisher_url": "https://www.tradingview.com",
       "published_at": "2026-12-17T02:29:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -4120,7 +5144,7 @@
       "publisher_url": "https://s.minkabu.jp",
       "published_at": "2026-12-17T02:27:31+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -4142,12 +5166,34 @@
       "publisher_url": "https://minkabu.jp",
       "published_at": "2026-12-17T02:18:07+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
       "themes": [
         "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "動向情報・影響未評価",
+      "reason": "AI関連キーワードに一致",
+      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "45f6ea15bf95d451629edb43",
+      "title": "デル、NVIDIA RTX Sparkを搭載した容積1.2Lの小型PC「Dell Creator Edition Desktop」",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tUFNVc202MTl0bHZlSkN2ZW9LLWM2SmJHMkpxR3VSeXQ2RTJaSXNtOTVFT09OMFdUUTRnelo0bW9hc0ZlQnNteTkzWTJieFdXYllLalNzTDIyRnFLT2UtLUhhRXBhVks1QXc?oc=5",
+      "publisher": "kakaku.com",
+      "publisher_url": "https://news.kakaku.com",
+      "published_at": "2026-12-17T02:15:00+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "ai"
+      ],
+      "themes": [
+        "半導体・基盤"
       ],
       "related_stocks": [],
       "official": false,
@@ -4193,10 +5239,39 @@
       "publisher_url": "https://kabutan.jp",
       "published_at": "2026-12-17T02:09:43+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-7",
         "corporate_events"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [
+        {
+          "code": "9434",
+          "name": "ソフトバンク",
+          "basis": "見出しに企業名",
+          "matched": "ソフトバンク"
+        }
+      ],
+      "official": false,
+      "priority": "重要",
+      "signal": "企業イベント・影響未評価",
+      "reason": "提携",
+      "summary": "見出しに「提携」。発表内容と対象範囲を原文で確認。"
+    },
+    {
+      "id": "a03054d2314b89f3e4481451",
+      "title": "ソフトバンクＧ---大幅続伸、アンソロピックとアームがソフトウエア規格開発で提携",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EV0hwV3Z2YVpoN1Q0cExvcl9nZDAyT0RvenFkMEd1OWk0Z3AycGswcHpwamFBZ29neE1QSkI2TEZnXzhUU1ZXSmppYWM4ZDc1RTh4ejExc3JqSHhWenJheGNaSEE?oc=5",
+      "publisher": "TradingView",
+      "publisher_url": "https://fr.tradingview.com",
+      "published_at": "2026-12-17T02:09:43+00:00",
+      "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "companies-7"
       ],
       "themes": [
         "企業・決算"
@@ -4223,7 +5298,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-17T02:09:25+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-14"
       ],
@@ -4238,35 +5313,6 @@
       "summary": "見出しに「受注」。発表内容と対象範囲を原文で確認。"
     },
     {
-      "id": "a03054d2314b89f3e4481451",
-      "title": "ソフトバンクＧ---大幅続伸、アンソロピックとアームがソフトウエア規格開発で提携",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HaTJvam13c2x1LXBURlJjdi1kODNaeDlzM1V1cW9icEk0WGpwMGNOM3kyM2dzakpIb1RMTU9aaC1PZnJyVWRydFUyWnVCaWFLNnhqd013ak1MMk9VOThNTjNraUZrUQ?oc=5",
-      "publisher": "TradingView",
-      "publisher_url": "https://www.tradingview.com",
-      "published_at": "2026-12-17T02:09:00+00:00",
-      "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "companies-7"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [
-        {
-          "code": "9434",
-          "name": "ソフトバンク",
-          "basis": "見出しに企業名",
-          "matched": "ソフトバンク"
-        }
-      ],
-      "official": false,
-      "priority": "重要",
-      "signal": "企業イベント・影響未評価",
-      "reason": "提携",
-      "summary": "見出しに「提携」。発表内容と対象範囲を原文で確認。"
-    },
-    {
       "id": "403fd0d83d3098ae32eac37a",
       "title": "ソフトバンクＧ---大幅続伸、アンソロピックとアームがソフトウエア規格開発で提携",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHNzWG9MRk5XbGV4bVJBYVMzQ3d5UUtDMUlYX1V1QTlZcUhhU2g1bWNYMGVIOU1vV1FHR092VXpDbFhHSkhCWHAxeDE2TS1fRHVMUWVXVm1MbGpiUDZ5eXViMW9JODBYUlJKeFI5REJYTDhmVU9wWWxkWk9tZjlQd0t5WjdLMEhzaUpVN9IBjAFBVV95cUxPcHNzWG9MRk5XbGV4bVJBYVMzQ3d5UUtDMUlYX1V1QTlZcUhhU2g1bWNYMGVIOU1vV1FHR092VXpDbFhHSkhCWHAxeDE2TS1fRHVMUWVXVm1MbGpiUDZ5eXViMW9JODBYUlJKeFI5REJYTDhmVU9wWWxkWk9tZjlQd0t5WjdLMEhzaUpVNw?oc=5",
@@ -4274,7 +5320,7 @@
       "publisher_url": "https://topics.smt.docomo.ne.jp",
       "published_at": "2026-12-17T02:09:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-7"
       ],
@@ -4303,7 +5349,7 @@
       "publisher_url": "https://news.yahoo.co.jp",
       "published_at": "2026-12-17T02:07:04+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -4325,7 +5371,7 @@
       "publisher_url": "https://www.sankei.com",
       "published_at": "2026-12-17T02:00:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-9"
       ],
@@ -4354,7 +5400,7 @@
       "publisher_url": "https://www.viet-jo.com",
       "published_at": "2026-12-17T01:58:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-11"
       ],
@@ -4383,7 +5429,7 @@
       "publisher_url": "https://www.itmedia.co.jp",
       "published_at": "2026-12-17T01:57:52+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -4396,6 +5442,28 @@
       "signal": "動向情報・影響未評価",
       "reason": "AI関連キーワードに一致",
       "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
+    },
+    {
+      "id": "83fc5bf89be5abf0a1a9798a",
+      "title": "アステリア---大幅反発、自社株買い発表を受けて見直しの動きに(フィスコ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdVNoc3dLVHFkVG44dmVLVUZBQVhpYldSRlhzRGpZWnc2TVlvdFdGSVU1R0xHejNPSmtOYlNhb29MRzJ4OXVyY2hveXlCdzRnanFfZmcydVVxOEJZeHhJNzZKQlhsVUdBSGJmdHpkOW52T2M5UmgzcThfa3NMVHBRdG9uZUVGYjQ?oc=5",
+      "publisher": "Yahoo!ファイナンス",
+      "publisher_url": "https://finance.yahoo.co.jp",
+      "published_at": "2026-12-17T01:56:14+00:00",
+      "first_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "corporate_events"
+      ],
+      "themes": [
+        "企業・決算"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "発表",
+      "summary": "見出しに「発表」。発表内容と対象範囲を原文で確認。"
     },
     {
       "id": "f940f05a58d53c027ceae045",
@@ -4427,7 +5495,7 @@
       "publisher_url": "https://www.nikkei.com",
       "published_at": "2026-12-17T01:53:33+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-7"
       ],
@@ -4456,7 +5524,7 @@
       "publisher_url": "https://news.yahoo.co.jp",
       "published_at": "2026-12-17T01:50:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -4478,7 +5546,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-17T01:49:25+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-2"
       ],
@@ -4501,7 +5569,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T01:39:57+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -4552,7 +5620,7 @@
       "publisher_url": "https://toyokeizai.net",
       "published_at": "2026-12-17T01:30:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-1",
         "companies-7"
@@ -4590,7 +5658,7 @@
       "publisher_url": "https://response.jp",
       "published_at": "2026-12-17T01:15:02+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3"
       ],
@@ -4619,7 +5687,7 @@
       "publisher_url": "https://jpn.nec.com",
       "published_at": "2026-12-17T01:10:15+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "official"
       ],
@@ -4641,7 +5709,7 @@
       "publisher_url": "https://shikiho.toyokeizai.net",
       "published_at": "2026-12-17T01:08:34+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -4670,7 +5738,7 @@
       "publisher_url": "https://news.livedoor.com",
       "published_at": "2026-12-17T01:06:58+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3"
       ],
@@ -4699,7 +5767,7 @@
       "publisher_url": "https://kabutan.jp",
       "published_at": "2026-12-17T01:06:00+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3"
       ],
@@ -4728,7 +5796,7 @@
       "publisher_url": "https://prtimes.jp",
       "published_at": "2026-12-17T01:00:02+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -4750,7 +5818,7 @@
       "publisher_url": "https://news.livedoor.com",
       "published_at": "2026-12-17T01:00:00+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -4772,7 +5840,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-17T00:56:00+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -4816,7 +5884,7 @@
       "publisher_url": "https://moneyworld.jp",
       "published_at": "2026-12-17T00:51:00+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -4845,7 +5913,7 @@
       "publisher_url": "https://news.ksb.co.jp",
       "published_at": "2026-12-17T00:49:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-8"
       ],
@@ -4867,7 +5935,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T00:48:27+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3"
       ],
@@ -4896,7 +5964,7 @@
       "publisher_url": "https://www.moomoo.com",
       "published_at": "2026-12-17T00:48:11+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3",
         "companies-7"
@@ -4926,7 +5994,7 @@
       "publisher_url": "https://www.chiba-tv.com",
       "published_at": "2026-12-17T00:44:44+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-11"
       ],
@@ -4955,7 +6023,7 @@
       "publisher_url": "https://www.sakigake.jp",
       "published_at": "2026-12-17T00:40:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-11"
       ],
@@ -4984,7 +6052,7 @@
       "publisher_url": "https://news.livedoor.com",
       "published_at": "2026-12-17T00:40:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-11"
       ],
@@ -5013,7 +6081,7 @@
       "publisher_url": "https://xenospectrum.com",
       "published_at": "2026-12-17T00:33:00+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -5035,7 +6103,7 @@
       "publisher_url": "https://www2.jpx.co.jp",
       "published_at": "2026-12-17T00:32:09+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "official_disclosures"
       ],
@@ -5057,7 +6125,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T00:31:32+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3"
       ],
@@ -5086,7 +6154,7 @@
       "publisher_url": "https://shikiho.toyokeizai.net",
       "published_at": "2026-12-17T00:30:00+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-9"
       ],
@@ -5108,7 +6176,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T00:28:21+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -5137,7 +6205,7 @@
       "publisher_url": "https://www.bloomberg.com",
       "published_at": "2026-12-17T00:14:00+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16",
         "corporate_events"
@@ -5219,7 +6287,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T00:09:02+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -5241,7 +6309,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T00:07:03+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -5263,7 +6331,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-17T00:01:03+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-7"
       ],
@@ -5292,7 +6360,7 @@
       "publisher_url": "https://www.tradingview.com",
       "published_at": "2026-12-17T00:00:00+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-7"
       ],
@@ -5321,7 +6389,7 @@
       "publisher_url": "https://moneyworld.jp",
       "published_at": "2026-12-16T23:50:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -5343,7 +6411,7 @@
       "publisher_url": "https://www.mk.co.kr",
       "published_at": "2026-12-16T23:47:42+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -5366,7 +6434,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-16T23:40:33+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3"
       ],
@@ -5395,7 +6463,7 @@
       "publisher_url": "https://kabutan.jp",
       "published_at": "2026-12-16T23:40:00+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3"
       ],
@@ -5424,7 +6492,7 @@
       "publisher_url": "https://www.nikkei.com",
       "published_at": "2026-12-16T23:40:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3"
       ],
@@ -5453,7 +6521,7 @@
       "publisher_url": "https://minkabu.jp",
       "published_at": "2026-12-16T23:40:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3"
       ],
@@ -5482,7 +6550,7 @@
       "publisher_url": "https://news.yahoo.co.jp",
       "published_at": "2026-12-16T23:30:00+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-9"
       ],
@@ -5504,7 +6572,7 @@
       "publisher_url": "https://kabu-ir.com",
       "published_at": "2026-12-16T23:22:57+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-11"
       ],
@@ -5533,7 +6601,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-16T23:05:12+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -5562,7 +6630,7 @@
       "publisher_url": "https://www.businessinsider.jp",
       "published_at": "2026-12-16T23:00:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -5584,7 +6652,7 @@
       "publisher_url": "https://japan.cnet.com",
       "published_at": "2026-12-16T22:48:00+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -5606,7 +6674,7 @@
       "publisher_url": "https://atmarkit.itmedia.co.jp",
       "published_at": "2026-12-16T22:45:00+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -5628,7 +6696,7 @@
       "publisher_url": "https://jp.investing.com",
       "published_at": "2026-12-16T22:45:00+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3",
         "robotics"
@@ -5658,7 +6726,7 @@
       "publisher_url": "https://topics.smt.docomo.ne.jp",
       "published_at": "2026-12-16T22:15:00+00:00",
       "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3",
         "robotics"
@@ -5688,7 +6756,7 @@
       "publisher_url": "https://kabutan.jp",
       "published_at": "2026-12-16T22:15:00+00:00",
       "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3",
         "robotics"
@@ -5770,7 +6838,7 @@
       "publisher_url": "https://news.livedoor.com",
       "published_at": "2026-12-16T22:10:00+00:00",
       "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-2"
       ],
@@ -5792,7 +6860,7 @@
       "publisher_url": "https://jp.investing.com",
       "published_at": "2026-12-16T22:07:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -5814,7 +6882,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-16T22:06:14+00:00",
       "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -5858,7 +6926,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-16T21:39:24+00:00",
       "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -5880,7 +6948,7 @@
       "publisher_url": "https://www.techno-edge.net",
       "published_at": "2026-12-16T21:30:03+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -5902,7 +6970,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-16T21:29:38+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -5947,7 +7015,7 @@
       "publisher_url": "https://www.bloomberg.com",
       "published_at": "2026-12-16T21:07:30+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -5991,7 +7059,7 @@
       "publisher_url": "https://dcross.impress.co.jp",
       "published_at": "2026-12-16T21:00:00+00:00",
       "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -6013,7 +7081,7 @@
       "publisher_url": "https://t.co",
       "published_at": "2026-12-16T21:00:00+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-7"
       ],
@@ -6035,7 +7103,7 @@
       "publisher_url": "https://txbiz.tv-tokyo.co.jp",
       "published_at": "2026-12-16T20:45:00+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -6064,7 +7132,7 @@
       "publisher_url": "https://www.kyoto-np.co.jp",
       "published_at": "2026-12-16T20:40:00+00:00",
       "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-16"
       ],
@@ -6093,7 +7161,7 @@
       "publisher_url": "https://www.sbbit.jp",
       "published_at": "2026-12-16T20:34:00+00:00",
       "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "corporate_events"
       ],
@@ -6115,7 +7183,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-16T20:09:24+00:00",
       "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-1"
       ],
@@ -6144,7 +7212,7 @@
       "publisher_url": "https://www2.jpx.co.jp",
       "published_at": "2026-12-16T19:30:54+00:00",
       "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "official_disclosures"
       ],
@@ -6166,7 +7234,7 @@
       "publisher_url": "https://diamond.jp",
       "published_at": "2026-12-16T19:25:00+00:00",
       "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-2"
       ],
@@ -6188,7 +7256,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-16T18:57:59+00:00",
       "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-14"
       ],
@@ -6210,7 +7278,7 @@
       "publisher_url": "https://t.co",
       "published_at": "2026-12-16T18:57:27+00:00",
       "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "companies-3",
         "robotics"
@@ -6233,7 +7301,7 @@
       "publisher_url": "https://openai.com",
       "published_at": "2026-12-16T18:31:49+00:00",
       "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -6284,7 +7352,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-16T18:05:00+00:00",
       "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "ai"
       ],
@@ -6365,6 +7433,28 @@
       "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
     },
     {
+      "id": "1056b8c62ec837cd8ab20946",
+      "title": "データセンター投資の過熱を警戒－豪マッコーリー、案件厳選へ フォトギャラリー | TBS CROSS DIG with Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnRNSEhQck1LQkR3Q0luQ2pSdjBlSjZlTjJ1RlY1UE9BenFoam9iQUlINVN3ejNEbVNkeDJYQ2kyeGVEanYxUmFQaERjRHdDbnVYdmItS21SaUEwa3RiTFBWM1I3OG5KZms4YjhiZWl1MVVhTlByNUx1d3NJQlhLMUk4T25FYVU?oc=5",
+      "publisher": "TBS NEWS DIG",
+      "publisher_url": "https://newsdig.tbs.co.jp",
+      "published_at": "2026-12-16T17:39:06+00:00",
+      "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
+      "source_ids": [
+        "chips"
+      ],
+      "themes": [
+        "半導体・基盤"
+      ],
+      "related_stocks": [],
+      "official": false,
+      "priority": "参考",
+      "signal": "企業イベント・影響未評価",
+      "reason": "投資",
+      "summary": "見出しに「投資」。発表内容と対象範囲を原文で確認。"
+    },
+    {
       "id": "3630ab19f91ac4bb399b0d20",
       "title": "米ウォリントン、第2四半期は予想上回る データセンター冷却タンク販売が6,000万ドル規模へ",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtdlJYLWhpQkpJdEpzcW5FUEJERlZWekt0dDNRM0JzaW5QZEI2NE0zemE4QTZnZzJZdGpzSWRGSlBlN0hoTEZxR1lOZ29Bay02UWd1MVNuTllPeW1wamp4V0kyRjBlWnhTX3dPRWo4NHlJWnpl?oc=5",
@@ -6372,7 +7462,7 @@
       "publisher_url": "https://finance.biggo.jp",
       "published_at": "2026-12-16T17:35:00+00:00",
       "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "chips"
       ],
@@ -6417,7 +7507,7 @@
       "publisher_url": "https://finance.yahoo.co.jp",
       "published_at": "2026-12-16T17:00:37+00:00",
       "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
+      "last_seen_at": "2026-12-18T02:40:37.109376+00:00",
       "source_ids": [
         "quantum"
       ],
@@ -6435,1144 +7525,6 @@
       ],
       "official": false,
       "priority": "注目",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "bcda7bfd4467bc9608bf6484",
-      "title": "米4州がOpenAIや中国企業を提訴 暴走リスクAI、公開前の安全確認を",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQOXZZeGJQeUxDd2lMbjlxaXpaNlZESW5tS3ZMV2N4anl4SUR4WF9ueFROekNDcmFGOGNzWGtnRldUeFFoeVF4ZlVNakVvdFpfRll2cm1GRm5EYmhEZWdkWVFyRUo0WmpIMUE3aQ?oc=5",
-      "publisher": "日本経済新聞",
-      "publisher_url": "https://www.nikkei.com",
-      "published_at": "2026-12-16T16:17:09+00:00",
-      "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "source_ids": [
-        "ai"
-      ],
-      "themes": [
-        "AI"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "efdae254e76681481ed17b19",
-      "title": "米4州がOpenAIや中国企業提訴 「暴走リスクAI、公開前の安全確認を」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQOXZZeGJQeUxDd2lMbjlxaXpaNlZESW5tS3ZMV2N4anl4SUR4WF9ueFROekNDcmFGOGNzWGtnRldUeFFoeVF4ZlVNakVvdFpfRll2cm1GRm5EYmhEZWdkWVFyRUo0WmpIMUE3aQ?oc=5",
-      "publisher": "日本経済新聞",
-      "publisher_url": "https://www.nikkei.com",
-      "published_at": "2026-12-16T16:17:09+00:00",
-      "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "source_ids": [
-        "ai"
-      ],
-      "themes": [
-        "AI"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "9216f78b560af7b3a45e085a",
-      "title": "アルトリアとＪＴの企業連合、インペリアルに１株３８ポンドの買収提案＝米国株個別(株探ニュース)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeEdmd0FvMGZuWllaYXd1SERkOXFKU1ZONmFnb042RlMyLWxHc3RnUU5iSnlsZDYtSDd1d1NNbjVhY3U3M2x6WlhIRS1HMk5JWWFzQVlFYV9CbGN2RkRKQXNvcEpnR0ZDSDA3U1Uzcjloektqd2c0T3VrbGdvU2d2ZlJNdXdxenc?oc=5",
-      "publisher": "Yahoo!ファイナンス",
-      "publisher_url": "https://finance.yahoo.co.jp",
-      "published_at": "2026-12-16T16:11:36+00:00",
-      "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "source_ids": [
-        "corporate_events"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "企業イベント・影響未評価",
-      "reason": "買収",
-      "summary": "見出しに「買収」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "7caa2e1f3fa7c36f87e24c97",
-      "title": "アルトリアとＪＴの企業連合、インペリアルに１株３８ポンドの買収提案＝米国株個別",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2Y2lUQkxwMHVJU0NhaS1sUlFUVC1tc3pnMGxxT0ZQTDlTM1NqbDg4a1JCQVc1SENCYmRsdTlZdDZtMk4zOUhrNmJkLXRXeGJlWFE?oc=5",
-      "publisher": "株探",
-      "publisher_url": "https://s.kabutan.jp",
-      "published_at": "2026-12-16T16:09:00+00:00",
-      "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "corporate_events"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "企業イベント・影響未評価",
-      "reason": "買収",
-      "summary": "見出しに「買収」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "df7e7b3e1dd10a74b2780f41",
-      "title": "中国軍、米規制対象のAI半導体を79回以上要求―エヌビディア需要根強く",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wQ0VRZGRXQ1ZpenZmUWhrRmtNSzZWUS1pZllZUnBLU1RWMG9FTmVQS3BQMnM2am51S194RlhlTTdrRGFVOFBVNDM1YnA2UmNBU09zaE90ZDh4bndZS25zZnZyd9IBaEFVX3lxTE52VllxNVlSNDRCSG9kVkUzWC1NWTJqekpnTXU5VHVNbTNrdnNmMDJtVW1tUERPYU05V0FCQ09GeHdnS3hzUElwZ3FoUnl1VUlWQ2NCYk5YeHVxV2tVcmVoaVE3Q2c3b2Vv?oc=5",
-      "publisher": "財経新聞",
-      "publisher_url": "https://www.zaikei.co.jp",
-      "published_at": "2026-12-16T15:40:19+00:00",
-      "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "chips"
-      ],
-      "themes": [
-        "AI",
-        "半導体・基盤"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "fe0ecbe4269604dab5fa8db0",
-      "title": "米国、中国念頭に次世代AI半導体技術まで輸出規制",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVF9MMk05c0JyejVyeWs5ZEY4VlFuUE9MX0V2ZUI0My13c2RVUXNhdDh5c21UZG1kX1g2dlJsQ3loYUEtbjFMTjRLbjZRbDM3V21lT1ZXOEJDcjNIaldZMUZqdmZuLUpKX1N0aFAwSXJHWUItZE5jeExmNko1cWVvOA?oc=5",
-      "publisher": "조선일보",
-      "publisher_url": "https://www.chosun.com",
-      "published_at": "2026-12-16T15:34:00+00:00",
-      "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "chips"
-      ],
-      "themes": [
-        "AI",
-        "半導体・基盤"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "注意語あり・原文確認",
-      "reason": "輸出規制",
-      "summary": "見出しに「輸出規制」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "c1034dd6e4349994bad0a0e3",
-      "title": "人工知能はどこまで進歩するのか？",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeW1pSXhsSXFxZ29BLURtZk5tQ1JRa0NMSGR5cldqVUZ1cy1wMlRKWEp1ZGhDUjZhMUFFSFBPeE1zUFNxNWlRVGg3eUQwUVVUWk80Ql8waTlYN3BZVFQtOW1yMzVCQnBpQ2lxcDNHQzFXN1g4WUVZcldsWkV5RzRYYTR2d3ZZRkFjVnY1NTE3MmhWRV9RVERXbA?oc=5",
-      "publisher": "World Economic Forum",
-      "publisher_url": "https://jp.weforum.org",
-      "published_at": "2026-12-16T15:32:36+00:00",
-      "first_seen_at": "2026-12-17T08:57:18.598999+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "source_ids": [
-        "ai"
-      ],
-      "themes": [
-        "AI"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "9cf4f8208172e23476f32913",
-      "title": "ニデック、27年3月期業績予想を売上・利益とも上方修正 中間期も増収増益 監査法人は「結論不表明」",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rTXdOcTlDMjJoNkZXM2hUNlhxVTFPeWRNQU0zZUZDSjAxUEVDeVYtckpyZEFrZnIzLVcwbWl1ZkpHMVBVMGZaM2l6V3pyNE5SWUE?oc=5",
-      "publisher": "電波新聞デジタル",
-      "publisher_url": "https://dempa-digital.com",
-      "published_at": "2026-12-16T15:12:34+00:00",
-      "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "companies-16"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [
-        {
-          "code": "6594",
-          "name": "ニデック",
-          "basis": "見出しに企業名",
-          "matched": "ニデック"
-        }
-      ],
-      "official": false,
-      "priority": "重要",
-      "signal": "企業イベント・影響未評価",
-      "reason": "上方修正",
-      "summary": "見出しに「上方修正」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "ebf079a09119e2d91aaa9883",
-      "title": "アングル：中国企業、ＡＩ半導体確保へ規制の抜け穴探る 米国とのいたちごっこ",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wQjczSjl1aG4zakk2RDJTQUVwMW1GVF8tQ19JMnBmTExyTXFORHdpVHAxWk14UlQtbm1ldTdaUHVxTS1YNTZpeEVBd0hmVVBrOVd1Ykl3eXBjdw?oc=5",
-      "publisher": "ニューズウィーク日本版",
-      "publisher_url": "https://www.newsweekjapan.jp",
-      "published_at": "2026-12-16T15:00:00+00:00",
-      "first_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "chips"
-      ],
-      "themes": [
-        "半導体・基盤"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "8bb6491e27e2e53be26423ad",
-      "title": "NTT西・北村社長「関西でも」 IOWN技術実装の光の街構想",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tM01xcHp6MGpndnZPU1BwMzNNTDEtZjNBT3N3VFRFMkpyVEVDQV8ydkg1bTNxRlNTbjdoc2lOaWE1WkxIeV9aOHRVTEM5ZEtiWmY3R013cjdMUDhVcU54ejNKYnpoa19N?oc=5",
-      "publisher": "毎日新聞",
-      "publisher_url": "https://mainichi.jp",
-      "published_at": "2026-12-16T15:00:00+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "quantum"
-      ],
-      "themes": [
-        "量子・IOWN"
-      ],
-      "related_stocks": [
-        {
-          "code": "9432",
-          "name": "NTT",
-          "basis": "見出しに企業名",
-          "matched": "NTT"
-        }
-      ],
-      "official": false,
-      "priority": "注目",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "f668dbbb1844ead0fedcaf21",
-      "title": "NVIDIA、アマゾンにAI半導体「後払い」認める 約1年",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OdFM3N2FWQUN2c1pXY0VzbHhTaXlSM2hEQTJKQTRCb0tUVFVrc0Y4bGJKVFpXajE0aGFpUTRXVUtoc1BhR045NE8teGk1SVVwZ21kcDJhNVRuaTVlQnlFNVdzdmFsd1VxTkw2SjVQVE9Hanl0blpJ?oc=5",
-      "publisher": "日本経済新聞",
-      "publisher_url": "https://www.nikkei.com",
-      "published_at": "2026-12-16T15:00:00+00:00",
-      "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "source_ids": [
-        "ai"
-      ],
-      "themes": [
-        "AI",
-        "半導体・基盤"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "9210d419169fc56ce7f8716a",
-      "title": "【GALLERIA】動画編集・映像制作を支える「NVIDIA Studio認定PC」発売 GeForce RTX GPUとStudio Driverを標準搭載",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqSy1hM1pFNEJtRVNIVGtwVXRfellIVVJjX1NPTUdxNlBGcERwX01aYm1odnJKUG1lVi1PMFNYLTFYa3diaE0zNkQ4RE5fMi1EWW12aWtjaGQwd3IxaFZPbXZ1dC1Pdw?oc=5",
-      "publisher": "Dospara",
-      "publisher_url": "https://cts.dospara.co.jp",
-      "published_at": "2026-12-16T14:59:44+00:00",
-      "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "source_ids": [
-        "ai"
-      ],
-      "themes": [
-        "半導体・基盤"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "7852660e71680f5327dc41c0",
-      "title": "生成AIのサブスク、研究費からの支出は認められるか",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tY2pyMEYtbHJWaFRKU1FTZTlaZXY3LUFqOUZVdGozTkxqVWFhOUNqYVVDWUl6dXFsSGdtaHM2SHVJbjhQM1ZQdjZfOHZkeU5sbzNlTThlOVlZWEo1NTNXYU41Nk4ycW5KOHBTVm9vNkVEaVVPNjM4RU9SLVlkdw?oc=5",
-      "publisher": "日経メディカル",
-      "publisher_url": "https://medical.nikkeibp.co.jp",
-      "published_at": "2026-12-16T14:45:11+00:00",
-      "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "source_ids": [
-        "ai"
-      ],
-      "themes": [
-        "AI"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "b2a98d5f12e4474e8095c089",
-      "title": "NaverのAIファクトリー、Brookfieldの資本とNvidiaのGPUで90億ドル規模のインフラ推進",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2UDlobl96ZmpUSnZsYldycVkzSFR2cDU5QmQ3bERkYS1YX0RYMkF1MU9tTzUzb2ZJSGdVNXNtTlR4TlVmLVJqRUdmR0hURFZtMjctTWhPak9YeTVtMDZ5R0xZdWctb1V1a2NuanJBeHA2czE0?oc=5",
-      "publisher": "BigGo ファイナンス",
-      "publisher_url": "https://finance.biggo.jp",
-      "published_at": "2026-12-16T14:25:00+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "ai",
-        "chips"
-      ],
-      "themes": [
-        "AI",
-        "半導体・基盤"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "d3a1bce08d85240dd4d52c59",
-      "title": "米4州の司法長官、OpenAIやグーグルなどを提訴 高リスクAIの開発・公開停止を要求",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wVk1fSEl4YThnVmxXc3FRREt3cXFOWGNueWNLTFlYWVVkdzZsblRaZWNoalZKSXRGRzFCaHQ4QThGVVg2NDVrR1UzTU0zbm11TXJv?oc=5",
-      "publisher": "ビジネス+IT",
-      "publisher_url": "https://www.sbbit.jp",
-      "published_at": "2026-12-16T13:44:00+00:00",
-      "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "source_ids": [
-        "ai"
-      ],
-      "themes": [
-        "AI"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "c8cafd7465881bdf8cde2e98",
-      "title": "自由進度学習で生成AIと対話～福岡市立草ヶ江小学校がEDIX福岡で授業公開",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTElyWkpEU0FYNFJvQTFoV2JZZk5zeGlwSmh5TDNHeHFGQnN3eTIwU043TXcwVWhWZUdYZUc0ZExTR01ETW9nWjZFbmtUT2t0U21CRUJR?oc=5",
-      "publisher": "教育家庭新聞社",
-      "publisher_url": "https://www.kknews.co.jp",
-      "published_at": "2026-12-16T13:43:07+00:00",
-      "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "source_ids": [
-        "ai"
-      ],
-      "themes": [
-        "AI"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "1056b8c62ec837cd8ab20946",
-      "title": "データセンター投資の過熱を警戒－豪マッコーリー、案件厳選へ フォトギャラリー | TBS CROSS DIG with Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnRNSEhQck1LQkR3Q0luQ2pSdjBlSjZlTjJ1RlY1UE9BenFoam9iQUlINVN3ejNEbVNkeDJYQ2kyeGVEanYxUmFQaERjRHdDbnVYdmItS21SaUEwa3RiTFBWM1I3OG5KZms4YjhiZWl1MVVhTlByNUx1d3NJQlhLMUk4T25FYVU?oc=5",
-      "publisher": "TBS NEWS DIG",
-      "publisher_url": "https://newsdig.tbs.co.jp",
-      "published_at": "2026-12-16T13:35:39+00:00",
-      "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "chips"
-      ],
-      "themes": [
-        "半導体・基盤"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "企業イベント・影響未評価",
-      "reason": "投資",
-      "summary": "見出しに「投資」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "e0b8477779e7500a7674950e",
-      "title": "フリーポート・マクモランが1株当たり$0.15の配当を宣言",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xU043R1pDWWJBOU1odzFTZ0hPNEY2aW9VUXhHQzlraGk1ckl3SlU1djdEZmszWWg0RVpEWGFzdW9oREpnVmNKUnRZdUV2OHJ6WG1GRnNaenFURUNIdEMtNkI5cmw4ZWttdFNBTEVSMFQ?oc=5",
-      "publisher": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "publisher_url": "https://jp.investing.com",
-      "published_at": "2026-12-16T13:24:00+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "companies-10",
-        "companies-8"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [
-        {
-          "code": "7047",
-          "name": "ポート",
-          "basis": "見出しに企業名",
-          "matched": "ポート"
-        },
-        {
-          "code": "4478",
-          "name": "フリー",
-          "basis": "見出しに企業名",
-          "matched": "フリー"
-        }
-      ],
-      "official": false,
-      "priority": "注目",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "acaf37e13e86bef6ed4a978d",
-      "title": "〔決算〕ニデック監査法人、判断示さず＝中間財務諸表も「お墨付き」なし☆差替(時事通信)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3N5cDZqWTlSZXhfOVBFX1VnWncxLXRFVUNGQ0s4ejVKbFdEWFo3UE5UUXdkUk93YUtjZmloMHJDTHNSYWF6cFJWWjRRdU1BOHJMcER1dVVKMlJoSUR3SHVGSUl5NVBQaExPTV9zZ3NNUXBMN3RjOFdOUS1NekNIQVVLOHd3eG8?oc=5",
-      "publisher": "Yahoo!ファイナンス",
-      "publisher_url": "https://finance.yahoo.co.jp",
-      "published_at": "2026-12-16T13:18:01+00:00",
-      "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "source_ids": [
-        "companies-16"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [
-        {
-          "code": "6594",
-          "name": "ニデック",
-          "basis": "見出しに企業名",
-          "matched": "ニデック"
-        }
-      ],
-      "official": false,
-      "priority": "重要",
-      "signal": "企業イベント・影響未評価",
-      "reason": "決算",
-      "summary": "見出しに「決算」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "2d7fc4db08e4f6cddc6e8196",
-      "title": "【ノーカット】半期報告書、意見表明せず ニデック、不正問題で",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4UE5DWHVIaHdGS3hHd1ppQm9xZ2IwaHhZdjRkNmRvcUlEb3hOZ1N4R2FtQW1kbmFjVkc2NnktU01lOWpjbmFPck5NTQ?oc=5",
-      "publisher": "47NEWS",
-      "publisher_url": "https://www.47news.jp",
-      "published_at": "2026-12-16T13:09:06+00:00",
-      "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "companies-16"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [
-        {
-          "code": "6594",
-          "name": "ニデック",
-          "basis": "見出しに企業名",
-          "matched": "ニデック"
-        }
-      ],
-      "official": false,
-      "priority": "重要",
-      "signal": "注意語あり・原文確認",
-      "reason": "不正",
-      "summary": "見出しに「不正」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "91948645ea198ac6488f0436",
-      "title": "AppLovinがCriteoを15億ドルで買収へ、1株27.50ドルで提案",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhZjIwQWZBTEp1Ul8wZzFWZEZZb05mUWxyU0NDLXJwR1VfdmpsTnlZcmxRWVBQa2xuMEdZUkRzMjZlMFJTazVkem9DM1R3YU9ObWVsV1dRd25qOGFHUU5UOTF6a2xvTGlLQlhyZUxLclI?oc=5",
-      "publisher": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "publisher_url": "https://jp.investing.com",
-      "published_at": "2026-12-16T13:09:00+00:00",
-      "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "corporate_events"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "企業イベント・影響未評価",
-      "reason": "買収",
-      "summary": "見出しに「買収」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "464295c31ff41a59cd6c1657",
-      "title": "半期報告書「意見表明せず」 ニデック 不正会計問題で",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZDc5ZTBJMjM1TU5fcUpkMmlSbC1pNXFGZF9XeGlobGFFelFZUDF2VTlydF9UeGNfUGx0VG9VaHBRcjI5dW1keUdvdS1fMzk4S1EtNTZMWGU2YnRJUFE?oc=5",
-      "publisher": "テレ東BIZ",
-      "publisher_url": "https://txbiz.tv-tokyo.co.jp",
-      "published_at": "2026-12-16T13:00:00+00:00",
-      "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "companies-16"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [
-        {
-          "code": "6594",
-          "name": "ニデック",
-          "basis": "見出しに企業名",
-          "matched": "ニデック"
-        }
-      ],
-      "official": false,
-      "priority": "重要",
-      "signal": "注意語あり・原文確認",
-      "reason": "不正",
-      "summary": "見出しに「不正」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "dc1cc039c22246a53527556a",
-      "title": "学びエイドがＳ高カイ気配、２７年４月期業績予想を上方修正",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xc2xUYzNBRWR6bTRxSUpFWXBLS1hmaUw3a1hWazBhNFRmUmdMdl9QNERLSW9KN1ZwdkZFS1JJdWtqWnRGdjBRaHhlLUsxcklUdXc?oc=5",
-      "publisher": "株探",
-      "publisher_url": "https://s.kabutan.jp",
-      "published_at": "2026-12-16T12:30:11+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "corporate_events"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "企業イベント・影響未評価",
-      "reason": "上方修正",
-      "summary": "見出しに「上方修正」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "31d6e00abcb37457340d7758",
-      "title": "インペリアル株上昇、高値買収案期待",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WdGhZaFRYNUZWb3pWTFFDYnd4bDM1cl90Tk9QclJqaVkzV3M1MkprZm14NnRVMmlpdXZnaGdMZ2Jvb0V5bHRyZG9YbzhhNWpYRURMbzdPQkpCcWpFa2FCUE5fT09aNDRqaVU3NVJlT0phb19mWnI4?oc=5",
-      "publisher": "TradingView",
-      "publisher_url": "https://id.tradingview.com",
-      "published_at": "2026-12-16T12:16:18+00:00",
-      "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "corporate_events"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "企業イベント・影響未評価",
-      "reason": "買収",
-      "summary": "見出しに「買収」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "b66a2a6ef0f5bd2a3e44a69d",
-      "title": "【湧德電子 FY2026 Q3 決算説明会】台湾・湧德電子、第3四半期EPS 2.90台湾ドルで前年同期比73.7%増 通期見通しに自信",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZV3FkbFplb19McU5RZHBpNTdBTnktMXBULUFWMGlJUkVzdHlpNzZOU3B5bUY2aFRiUVBEYWVBaU45WV9IcEY3VXo5R0JJc2xrU21jQzl1Z1B4d2k2UVNzVQ?oc=5",
-      "publisher": "BigGo ファイナンス",
-      "publisher_url": "https://finance.biggo.jp",
-      "published_at": "2026-12-16T12:04:00+00:00",
-      "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "companies-14"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "企業イベント・影響未評価",
-      "reason": "決算",
-      "summary": "見出しに「決算」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "9bc55552c2bf4e2a3781eb5e",
-      "title": "決算:ニデック社長「監査法人の交代検討せず」 上場維持へ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zd0FUOGc0NldpcERGeXAxY3NKSlctcDRqeFRZNmhCWXIzT05QN2tGcW9qY2J3SEVJQ2o3TFpKM1pLQTJNcjJZRnEzVTZsdTY5ekkwQWJkR19fYlphUi1YNTMxUENtZmZaZm5VWA?oc=5",
-      "publisher": "日本経済新聞",
-      "publisher_url": "https://www.nikkei.com",
-      "published_at": "2026-12-16T12:02:09+00:00",
-      "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "companies-16"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [
-        {
-          "code": "6594",
-          "name": "ニデック",
-          "basis": "見出しに企業名",
-          "matched": "ニデック"
-        }
-      ],
-      "official": false,
-      "priority": "重要",
-      "signal": "企業イベント・影響未評価",
-      "reason": "決算",
-      "summary": "見出しに「決算」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "4bb528bbcca20b9c1f344c5f",
-      "title": "【高配当利回り銘柄】ベスト30 ＜割安株特集＞ 12月16日版",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QdGVmd0tVVV9wSjNzS1BTTm05dDAyZWxyQWoyLW5HZWJtdHNGT2duN01Eb3dLT2hJczNGdmJNb0VpakEtbVVDX3VDbkprQk0xNnZjQkNYX1ZlSEFCRDNnSw?oc=5",
-      "publisher": "株探",
-      "publisher_url": "https://kabutan.jp",
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "companies-12"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "5f0b861768c35f482d06449d",
-      "title": "台湾の中信金、安泰銀買収で合意 「同株不同価」で19年来の膠着を解消",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lVno4TWo5MUxKb3kzdkFPZHdXa2pNYUFGRjhHVk1LNDcwT2NLZ3d6UlJCU1RUN3pQNHNUMHVnZC14c3lMWnFSQ1poenNFaUI2M3RiaUQ1cUhWa0JxeUg2YzNpQzhMTXRFYy11cTh6Q09yT3R3?oc=5",
-      "publisher": "BigGo ファイナンス",
-      "publisher_url": "https://finance.biggo.jp",
-      "published_at": "2026-12-16T11:55:00+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "source_ids": [
-        "corporate_events"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "企業イベント・影響未評価",
-      "reason": "買収",
-      "summary": "見出しに「買収」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "00774947d2615c4831b68b05",
-      "title": "台湾・中信金が310億台湾ドルで安泰銀買収、「同株不同価」で交渉決裂 労働組合がブラックボックスと批判、事前協議を要求",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lVno4TWo5MUxKb3kzdkFPZHdXa2pNYUFGRjhHVk1LNDcwT2NLZ3d6UlJCU1RUN3pQNHNUMHVnZC14c3lMWnFSQ1poenNFaUI2M3RiaUQ1cUhWa0JxeUg2YzNpQzhMTXRFYy11cTh6Q09yT3R3?oc=5",
-      "publisher": "BigGo ファイナンス",
-      "publisher_url": "https://finance.biggo.jp",
-      "published_at": "2026-12-16T11:55:00+00:00",
-      "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "corporate_events"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "企業イベント・影響未評価",
-      "reason": "買収",
-      "summary": "見出しに「買収」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "3aca88f44d96cf1d392c458e",
-      "title": "36.5％が社内データと生成AI/AIエージェントを連携、一方で6割はデータ整備に課題─インプレス総合研究所",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0ydGM4MzZVSXNKT3E1YmVjUkFsSEc5OVd5RGxQZTR0aWlESjdiR0pFNk04U21acExfRVJzWE5UQ2s4alo4QnhrV1hIUlNfMDZIRXBF?oc=5",
-      "publisher": "IT Leaders",
-      "publisher_url": "https://it.impress.co.jp",
-      "published_at": "2026-12-16T11:22:16+00:00",
-      "first_seen_at": "2026-12-16T22:36:44.597605+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "source_ids": [
-        "ai"
-      ],
-      "themes": [
-        "AI"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "6b95e656c5e228d50b3e75a8",
-      "title": "低リスクの pull request 承認を AI に任せる Meesho の仕組み",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMl9mdjA5S2ZaVzFfSmJyWnV2OGkwV1Y2R1FONDZaMTU0UGl1eHEtUFJ1SDQ2Xzd5NVVGUkx5aU1kdEpOU0NGbFNGUTBSdURDWHR2VVhaVWpFRi03Umd1a1NIRXBfQ1dLckp3MlBUa1cyaVVEUGtGUnhSTjA0NUFKc2xR?oc=5",
-      "publisher": "OpenAI",
-      "publisher_url": "https://openai.com",
-      "published_at": "2026-12-16T11:14:39+00:00",
-      "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "source_ids": [
-        "ai"
-      ],
-      "themes": [
-        "AI"
-      ],
-      "related_stocks": [],
-      "official": true,
-      "priority": "注目",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "05b56a6fa07c72c4e10aeded",
-      "title": "AIエージェントに100万円を託してみた（シミュレーション）― 20日目、σ-2到達2銘柄でも保有上限と現金225円の壁で売買ゼロ、総資産は-0.71%｜がちもとさん",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1sX3luRHBqbWVUR1VYa2tqMU5XVkJBUi02Z1BxNzE3ZC1CekhIdmN5VWZjWmdKUDJWSEdr?oc=5",
-      "publisher": "Howl.Link",
-      "publisher_url": "https://t.co",
-      "published_at": "2026-12-16T11:13:00+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "companies-3"
-      ],
-      "themes": [
-        "AI"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "f2a51cdaf3069e0f8a3ed483",
-      "title": "【ガバメントクラウド】個人情報を守りながら生成AIを活用 税の問い合わせや保護者向けの文書づくりを支援【奈良市】",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvTHdSVDlmcEhlQkZEQkU5amYzYnUxdk9QNFRQQUNFeG1BUHowYklSX3AzOU5nazdhVXJ0R2VfaFVHSGF1VzhKelBacDFLcXNRN2NUSTloMWRuNFBSYmZ4eWIxY1UtM0xBRkNMWGFGRnI?oc=5",
-      "publisher": "デジタル庁ニュース",
-      "publisher_url": "https://digital-agency-news.digital.go.jp",
-      "published_at": "2026-12-16T11:09:18+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "source_ids": [
-        "ai"
-      ],
-      "themes": [
-        "AI"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "5b7b17efb59f84e7e471c7d2",
-      "title": "〔決算〕ニデック監査法人、判断示さず（時事通信）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mdnotNmJNVFZQYW44dzNVWWR3NkdTSWRSc2hFQXdzZmpZYVVlRTBJcUJheWIyQ3laRXgtZE1tQVE2cVdSSzUxWjlKNXhKbHFNOGRwWE4ySXM0LWNPcDRyU2ZjV3NySi1iUUZsSFJmQjRLY1R2WXRjZUZmdnctQ28?oc=5",
-      "publisher": "Yahoo!ニュース",
-      "publisher_url": "https://news.yahoo.co.jp",
-      "published_at": "2026-12-16T11:00:49+00:00",
-      "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "companies-16"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [
-        {
-          "code": "6594",
-          "name": "ニデック",
-          "basis": "見出しに企業名",
-          "matched": "ニデック"
-        }
-      ],
-      "official": false,
-      "priority": "重要",
-      "signal": "企業イベント・影響未評価",
-      "reason": "決算",
-      "summary": "見出しに「決算」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "0ebe7abe8e3441d3a5e2e8d9",
-      "title": "イトクロが急反発、１３５万株を上限とする自社株買いを実施へ",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tQXdQQzRNTmwzUXRMcjdvZk5tSmdrVjEtakNacHNBT2xUa3RwdFdwY2lLUU5uYWZodlVqZVJaaG9nRU1fVzdwcF96ZndLMWFxRWZKdEw1NkNDRi1SZ3VvTg?oc=5",
-      "publisher": "株探",
-      "publisher_url": "https://kabutan.jp",
-      "published_at": "2026-12-16T10:30:33+00:00",
-      "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "source_ids": [
-        "corporate_events"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "b86b39df477f13acf85a794d",
-      "title": "ふれぶぅ🐶/ハイブリッド投資家=高配当✖️キャピタルゲイン💰 (@frebuuu_hybrid) on X",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Vemx2VERING1DUjRDeTRqdlFwUHhBSWozbnlrWmJqcUUzRjlpWklRYXFzTHl5QUFRMEJv?oc=5",
-      "publisher": "Howl.Link",
-      "publisher_url": "https://t.co",
-      "published_at": "2026-12-16T10:21:47+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "companies-7"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "企業イベント・影響未評価",
-      "reason": "投資",
-      "summary": "見出しに「投資」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "ce8eecf8711ee18dd64b63c5",
-      "title": "本日の【自社株買い】銘柄 (16日大引け後 発表分)",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQMzUycnZhZEhFWGFhNnRNa0NhSEtueGxyV2tWYXJLOWpyN28tZ1VYaEViLV95TUY1MzFfaDVwS0dxZkZqM21KMUxZbDRDRkEtSGc?oc=5",
-      "publisher": "株探",
-      "publisher_url": "https://s.kabutan.jp",
-      "published_at": "2026-12-16T10:20:00+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "corporate_events"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "企業イベント・影響未評価",
-      "reason": "発表",
-      "summary": "見出しに「発表」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "4cefc4487def238b905d6125",
-      "title": "残業代の減少をきっかけに新NISAで高配当株へ…資産1億円の個人投資家が語る「金利のある世界」の銘柄選び",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56SS01MHdCQy14RENab0I4M05XZUk4MEprcThiM0RFdHBFUkFQYXo4dC1MUF80YmxuNGtHSUpDY2FqaXEwUGRkX0NtVTBzQnBaQ3FSY2JLWHdEMVFTaHFSdzFkQVdkNXczVGJCTWVGVzkxclpHXzBuYTZPZWR0TEk?oc=5",
-      "publisher": "Yahoo!ニュース",
-      "publisher_url": "https://news.yahoo.co.jp",
-      "published_at": "2026-12-16T10:10:00+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "source_ids": [
-        "companies-2"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "企業イベント・影響未評価",
-      "reason": "投資",
-      "summary": "見出しに「投資」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "9b3b549c835227aeb992d235",
-      "title": "【ニデック】上場維持のカギ握る「監査意見」は4回目の不表明 売上高は約1兆5000億円 戒田社長「誠実な対応を一層高める」 中間決算発表",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTMVhpS2ZkS3ltejctYmViN0VGUXNyWW00THFoOFNwRVR2NWhiTmFCai1ncGU1T3c3SU1ROHBxekV3SnZUZVFzM3lmaHhLbUVmNHlBNjNITDNrWGtNWFhKbkdQZmc5X3lrWUcxalFEODFYdVNpanVidDJfWGotT3M?oc=5",
-      "publisher": "Yahoo!ニュース",
-      "publisher_url": "https://news.yahoo.co.jp",
-      "published_at": "2026-12-16T10:07:14+00:00",
-      "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "source_ids": [
-        "companies-16"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [
-        {
-          "code": "6594",
-          "name": "ニデック",
-          "basis": "見出しに企業名",
-          "matched": "ニデック"
-        }
-      ],
-      "official": false,
-      "priority": "重要",
-      "signal": "企業イベント・影響未評価",
-      "reason": "決算／発表",
-      "summary": "見出しに「決算・発表」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "6365153b6186beda3de470d6",
-      "title": "マサン・グループと三菱商事、MCH の主力ブランドのグローバル展開に向けて戦略的提携",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92YnpYQ0QtWXNiTGhsN0tOYTI4dGpwUzZQWkFjLUFGeWVVZl9jX3hqX0t1dkRXMW82czg5QTY0cFU1VU1zV3didEJua3p2NEdpSS1iWGJqcm1DZG9VdTJYOEpGR2kxdE0?oc=5",
-      "publisher": "Business Wire",
-      "publisher_url": "https://www.businesswire.com",
-      "published_at": "2026-12-16T10:06:00+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "companies-11"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [
-        {
-          "code": "8058",
-          "name": "三菱商事",
-          "basis": "見出しに企業名",
-          "matched": "三菱商事"
-        }
-      ],
-      "official": false,
-      "priority": "重要",
-      "signal": "企業イベント・影響未評価",
-      "reason": "提携",
-      "summary": "見出しに「提携」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "c26919c68f3b4cf116a6a2cd",
-      "title": "生成AI大賞2026、ワンストラクションがグランプリ 8組の事例を表彰",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdlJuMXEtdkdEbkthS0dKYUhJSjdaU3pWT2xzYjdxRUtUU1JLcE90aG9LSXZTdkFXWHlVMkxsMmZJcUlxMVhqTDZhc19ueG9kSllobzlqOTZWaldUUTl2REtYblNuUWc?oc=5",
-      "publisher": "日経ビジネス電子版",
-      "publisher_url": "https://business.nikkei.com",
-      "published_at": "2026-12-16T10:00:00+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "source_ids": [
-        "ai"
-      ],
-      "themes": [
-        "AI"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "0fde6dc1bd9247be049466f4",
-      "title": "【四季報 新春号を編集長が解説】業績の二極化が加速／AIバブル懸念でも業績好調な注目株／アドバンテスト、イビデンほかAI関連注目は？／金利上昇・消費減税の影響／コナミやNTTなども業績明暗？",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LbndmWGpRYmxwQjIxeDY1U0FXRTU2Vk5NTjd4Z0MtdjZVUmx2OEZpaWFySkQta2RoR1hfTV82cWhRLXU4ZUxjYlF6UVFhZUpUUVdXcW1XNDVYUnM5MC1R?oc=5",
-      "publisher": "東洋経済オンライン",
-      "publisher_url": "https://toyokeizai.net",
-      "published_at": "2026-12-16T10:00:00+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "companies-1"
-      ],
-      "themes": [
-        "AI",
-        "企業・決算"
-      ],
-      "related_stocks": [
-        {
-          "code": "9432",
-          "name": "NTT",
-          "basis": "見出しに企業名",
-          "matched": "NTT"
-        }
-      ],
-      "official": false,
-      "priority": "注目",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "28cc000df7e7cac3380c45e1",
-      "title": "【雑記】退職に伴って持株会の退会で、１０万円の配当金が振り込まれました！: 人生はフリースタイル！ 学割日記【社会人編】",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZVUlRRGRXUHZQbzU2eTVnUjlGN1lEYVhENXhXWTJtRnc2YUFoMk90bUpWSzczbjcydmFJ?oc=5",
-      "publisher": "Howl.Link",
-      "publisher_url": "https://t.co",
-      "published_at": "2026-12-16T10:00:00+00:00",
-      "first_seen_at": "2026-12-17T02:48:16.010190+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "source_ids": [
-        "companies-10"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [
-        {
-          "code": "4478",
-          "name": "フリー",
-          "basis": "見出しに企業名",
-          "matched": "フリー"
-        }
-      ],
-      "official": false,
-      "priority": "注目",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "fe04c03e44ffd8ca60bc4587",
-      "title": "OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zVjFLeGoxV2VvZENJM2U5SVRhOVhYTm5XNnphSEZZb1pYUHVXbUZzRk5tb0hfemlHU0dZX1dEeEdXMmFIUmtsQ2xhdzhaQkFQY0lQMFFYdmVoaFltaHdISXM1UVR1VkdpaHdGbm04aVMtLVl2ZzY0bm14MHZIZw?oc=5",
-      "publisher": "GIGAZINE",
-      "publisher_url": "https://gigazine.net",
-      "published_at": "2026-12-16T09:45:00+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "source_ids": [
-        "ai"
-      ],
-      "themes": [
-        "AI"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "動向情報・影響未評価",
-      "reason": "AI関連キーワードに一致",
-      "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
-    },
-    {
-      "id": "211cd3e1e62928440441efa4",
-      "title": "ニデック、半期報告書に監査意見なし 不正会計の影響続く 純利益961億円・通期予想を上方修正",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oX3RhZWt4NHNmOVlZQm1RUXZlVFZyUzNhdDNEblRqZ1pXcTRWSFpyV2hyMFBtWFktZUtFT1VMcEt0Wm9uSTRhb0dIWG1aWWo0TjdZdGJZRnp3bnhzMmg1Q2RLUjJIbVdSM3Bvekd6VmhXYW40?oc=5",
-      "publisher": "BigGo ファイナンス",
-      "publisher_url": "https://finance.biggo.jp",
-      "published_at": "2026-12-16T09:35:00+00:00",
-      "first_seen_at": "2026-12-17T20:00:08.948446+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "companies-16"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [
-        {
-          "code": "6594",
-          "name": "ニデック",
-          "basis": "見出しに企業名",
-          "matched": "ニデック"
-        }
-      ],
-      "official": false,
-      "priority": "重要",
-      "signal": "注意語あり・原文確認",
-      "reason": "不正",
-      "summary": "見出しに「不正」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "dc1be3bbc0f4ef92f49e18fc",
-      "title": "ＭＫグループ「空港定額タクシー」「貸切サービス」受注システムに不正アクセス 新規予約などのサービス停止",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15QTNnckp1dHlVbXBnMG9UeDlvZDJpUkNpRWZnaDViVzFUb3d5YlFhVFZXVjVfR2w1Y2hiWXdjcEFkNmVKRnVlcnI2YTN4NVBfYkU1eUQ1Xy1pOHJmbF9jcDJ3?oc=5",
-      "publisher": "ABCテレビ",
-      "publisher_url": "https://www.asahi.co.jp",
-      "published_at": "2026-12-16T09:27:00+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T15:42:51.613758+00:00",
-      "source_ids": [
-        "companies-12"
-      ],
-      "themes": [
-        "企業・決算"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
-      "signal": "注意語あり・原文確認",
-      "reason": "不正",
-      "summary": "見出しに「不正」。発表内容と対象範囲を原文で確認。"
-    },
-    {
-      "id": "59c321c1b037fc81477d2957",
-      "title": "データセンターの立地規制求めて 署名を国に提出",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82VVl6elNHcmhYZnpHbFpIRGw3Q3dhajRFTDJORmVWOEhJeDFsVzdlOTRJR3k4UUhEa0RWTGQwN3h6amhtUnRybmZIR3VpY0F5MGNpQWZfaXZ1S2FTU3lTVm5EcHVvejA?oc=5",
-      "publisher": "NHK",
-      "publisher_url": "https://www.nhk.or.jp",
-      "published_at": "2026-12-16T09:25:40+00:00",
-      "first_seen_at": "2026-12-16T15:05:23.649821+00:00",
-      "last_seen_at": "2026-12-17T23:31:54.152236+00:00",
-      "source_ids": [
-        "chips"
-      ],
-      "themes": [
-        "半導体・基盤"
-      ],
-      "related_stocks": [],
-      "official": false,
-      "priority": "参考",
       "signal": "動向情報・影響未評価",
       "reason": "AI関連キーワードに一致",
       "summary": "技術・業界動向の参考情報。監視銘柄への影響は未評価。"
