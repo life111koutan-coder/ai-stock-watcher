@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:06:02.650713+00:00",
+  "generated_at": "2026-12-30T04:23:17.820605+00:00",
   "universe_count": 4434,
   "covered_count": 4325,
   "cycle_scanned_count": 4434,
@@ -575,26 +575,7 @@
       "news_cautions": []
     }
   ],
-  "batch_errors": [
-    "7851 カワセコンピュータサプライ: HTTP Error 404: Not Found (attempt 3/3)",
-    "7709 クボテック: HTTP Error 404: Not Found (attempt 3/3)",
-    "9149 大友ロジスティクスサービス: HTTP Error 404: Not Found (attempt 3/3)",
-    "9146 五健堂ホールディングス: HTTP Error 404: Not Found (attempt 3/3)",
-    "7985 ネポン: HTTP Error 404: Not Found (attempt 3/3)",
-    "7523 アールビバン: list index out of range (attempt 3/3)",
-    "8141 新光商事: list index out of range (attempt 3/3)",
-    "9508 九州電力: HTTP Error 404: Not Found (attempt 3/3)",
-    "9156 はなホールディングス: HTTP Error 404: Not Found (attempt 3/3)",
-    "8921 シーズクリエイト: HTTP Error 404: Not Found (attempt 3/3)",
-    "9239 ケーイーティ: HTTP Error 404: Not Found (attempt 3/3)",
-    "9169 大伸社: HTTP Error 404: Not Found (attempt 3/3)",
-    "9691 両毛システムズ: HTTP Error 404: Not Found (attempt 3/3)",
-    "9334 アイビスホールディングス: HTTP Error 404: Not Found (attempt 3/3)",
-    "9226 アイガー: HTTP Error 404: Not Found (attempt 3/3)",
-    "9223 ＡＳＮＯＶＡ: HTTP Error 404: Not Found (attempt 3/3)",
-    "9914 植松商会: HTTP Error 404: Not Found (attempt 3/3)",
-    "7946 光陽社: HTTP Error 404: Not Found (attempt 3/3)"
-  ],
+  "batch_errors": [],
   "recommendation_method": "株価・出来高・5日/20日推移に、直近72時間の関連ニュース見出しを加点。注意語のある銘柄は自動追加しません。",
   "line_notification": "送信済み",
   "note": "国内上場銘柄を営業日ごとに全件調査し、通信失敗は最大3回再試行します。ニュースは公開見出しの機械判定で、本文の将来予測ではありません。売買は実行しません。",
@@ -611,20 +592,20 @@
         "worst_return_pct": -13.11
       },
       "5": {
-        "completed": 44,
-        "wins": 23,
-        "win_rate_pct": 52.3,
-        "average_return_pct": 1.94,
+        "completed": 45,
+        "wins": 24,
+        "win_rate_pct": 53.3,
+        "average_return_pct": 2.11,
         "best_return_pct": 39.31,
         "worst_return_pct": -14.98
       },
       "20": {
-        "completed": 31,
+        "completed": 32,
         "wins": 17,
-        "win_rate_pct": 54.8,
-        "average_return_pct": 1.65,
+        "win_rate_pct": 53.1,
+        "average_return_pct": 0.07,
         "best_return_pct": 35.97,
-        "worst_return_pct": -29.98
+        "worst_return_pct": -48.99
       }
     }
   }
