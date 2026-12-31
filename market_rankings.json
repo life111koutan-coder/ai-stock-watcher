@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:55:47.072295+00:00",
+  "generated_at": "2026-12-31T04:33:34.004805+00:00",
   "cycle_date": "2026-12-31",
   "cycle_complete": true,
   "universe_count": 4434,
@@ -8,46 +8,6 @@
   "selection": "内国株式、株価100円以上、平均売買代金5000万円以上",
   "recommendation_method": "株価・出来高・5日/20日推移に、直近72時間の関連ニュース見出しを加点。注意語のある銘柄は自動追加しません。",
   "rankings": [
-    {
-      "code": "1944",
-      "name": "きんでん",
-      "market": "プライム（内国株式）",
-      "sector": "建設業",
-      "price": 6824.0,
-      "previous_close": 6778.0,
-      "change_pct": 0.68,
-      "five_day_pct": 4.86,
-      "twenty_day_pct": 12.17,
-      "avg_turnover": 3113568125,
-      "score": 94,
-      "tag": "強気",
-      "reasons": [
-        "短期平均が全体平均比+5.70%→+15点",
-        "直近5本は上向き→+12点",
-        "値動きの荒さ1.37%→リスク低→+4点",
-        "5日騰落率+4.86%→+5点",
-        "平均売買代金5,000万円以上→+4点",
-        "直近72時間の好材料見出し1件→+4点"
-      ],
-      "updated_at": "2026-12-30T16:55:47.072295+00:00",
-      "technical_score": 90,
-      "news_score": 4,
-      "information_adjustment": 4,
-      "news_evidence": [
-        {
-          "title": "きんでんがストップ高、営業益48%増・自社株買い発表で電設株に波及",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KSEVwQmlJYWVFSzZudE1kMjZ4ZjR0OFZLRjU4OHhFZmExc0RkRW5feFZrSXhJN1BmNkc1N3BDYkdFVkFnWDFFMW5SNFhpcVczWWp1bElJOVpRalNzMVUw?oc=5",
-          "published_at": "2026-12-30T08:10:00+00:00",
-          "publisher": "BigGo ファイナンス",
-          "official": false,
-          "priority": "参考",
-          "themes": [
-            "企業・決算"
-          ]
-        }
-      ],
-      "news_cautions": []
-    },
     {
       "code": "5932",
       "name": "三協立山",
@@ -794,6 +754,34 @@
         "直近5本は上向き→+12点",
         "値動きの荒さ1.47%→リスク低→+4点",
         "5日騰落率+4.89%→+5点",
+        "平均売買代金5,000万円以上→+4点",
+        "直近72時間に追加判断へ使える好材料見出しなし→+0点"
+      ],
+      "updated_at": "2026-12-30T16:55:47.072295+00:00",
+      "technical_score": 90,
+      "news_score": 0,
+      "information_adjustment": 0,
+      "news_evidence": [],
+      "news_cautions": []
+    },
+    {
+      "code": "1944",
+      "name": "きんでん",
+      "market": "プライム（内国株式）",
+      "sector": "建設業",
+      "price": 6824.0,
+      "previous_close": 6778.0,
+      "change_pct": 0.68,
+      "five_day_pct": 4.86,
+      "twenty_day_pct": 12.17,
+      "avg_turnover": 3113568125,
+      "score": 90,
+      "tag": "強気",
+      "reasons": [
+        "短期平均が全体平均比+5.70%→+15点",
+        "直近5本は上向き→+12点",
+        "値動きの荒さ1.37%→リスク低→+4点",
+        "5日騰落率+4.86%→+5点",
         "平均売買代金5,000万円以上→+4点",
         "直近72時間に追加判断へ使える好材料見出しなし→+0点"
       ],
@@ -4286,6 +4274,47 @@
       "news_score": 0,
       "information_adjustment": 0,
       "news_evidence": [],
+      "news_cautions": []
+    },
+    {
+      "code": "6954",
+      "name": "ファナック",
+      "market": "プライム（内国株式）",
+      "sector": "電気機器",
+      "price": 6275.0,
+      "previous_close": 6125.0,
+      "change_pct": 2.45,
+      "five_day_pct": 2.86,
+      "twenty_day_pct": 14.49,
+      "avg_turnover": 27965458450,
+      "score": 86,
+      "tag": "強気",
+      "reasons": [
+        "短期平均が全体平均比+7.23%→+15点",
+        "直近5本は上向き→+12点",
+        "値動きの荒さ2.45%→リスク中→-4点",
+        "5日騰落率+2.86%→+3点",
+        "平均売買代金5,000万円以上→+4点",
+        "直近72時間の好材料見出し1件→+6点"
+      ],
+      "updated_at": "2026-12-30T16:55:47.072295+00:00",
+      "technical_score": 80,
+      "news_score": 6,
+      "information_adjustment": 6,
+      "news_evidence": [
+        {
+          "title": "ファナック（6954）の株価が好決算でも14％下落｜今後は受注2,819億円に注目",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hV3JvVHdYY0J3OEZ3UHlJNnBYcE80UHhzUFpTWGtRQWQ2cEZvTEtWdDQwTzc3Ynd2OWhPMFBoZFVHcWhDUkF0NHVGWGFlMGtadUxPblFuX2w0UQ?oc=5",
+          "published_at": "2026-12-29T08:00:00+00:00",
+          "publisher": "日本投資機構株式会社",
+          "official": false,
+          "priority": "重要",
+          "themes": [
+            "ロボット",
+            "企業・決算"
+          ]
+        }
+      ],
       "news_cautions": []
     },
     {
@@ -9172,9 +9201,9 @@
       "news_evidence": [
         {
           "title": "「仲里依紗の長崎フリータイム」放送10回記念Tシャツの受注販売がスタート！ロケ地が並ぶツアーTシャツ風デザイン",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sZEpMTXdhdXdud01JUEJHdWZBOWFEWkJ4TGVhZTByaGJWdUttRllndTFaQ0d1ZFM4dVVUWDBHNThBZTlEaldZcWc1TVlxaHROVkZwZmtmNWwzZWlpbHNRUmNyTnI2R3lXMzZhSGgycw?oc=5",
-          "published_at": "2026-12-29T23:22:00+00:00",
-          "publisher": "Excite エキサイト",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NNGNVNE9BOFRoRjZ2X2pUR1JPQlFidXpINEdfbV9NMFc4dE9DWm45X3A0R05LZF9Eb18xSkc0WXMtM2hOMVdiNU9LUndfUzB5enNkMV9WVll3QQ?oc=5",
+          "published_at": "2026-12-29T23:35:05+00:00",
+          "publisher": "にじめん",
           "official": false,
           "priority": "重要",
           "themes": [
@@ -13676,34 +13705,6 @@
         "直近5本は上向き→+12点",
         "値動きの荒さ1.79%→リスク中→-4点",
         "5日騰落率+2.87%→+3点",
-        "平均売買代金5,000万円以上→+4点",
-        "直近72時間に追加判断へ使える好材料見出しなし→+0点"
-      ],
-      "updated_at": "2026-12-30T16:55:47.072295+00:00",
-      "technical_score": 80,
-      "news_score": 0,
-      "information_adjustment": 0,
-      "news_evidence": [],
-      "news_cautions": []
-    },
-    {
-      "code": "6954",
-      "name": "ファナック",
-      "market": "プライム（内国株式）",
-      "sector": "電気機器",
-      "price": 6275.0,
-      "previous_close": 6125.0,
-      "change_pct": 2.45,
-      "five_day_pct": 2.86,
-      "twenty_day_pct": 14.49,
-      "avg_turnover": 27965458450,
-      "score": 80,
-      "tag": "強気",
-      "reasons": [
-        "短期平均が全体平均比+7.23%→+15点",
-        "直近5本は上向き→+12点",
-        "値動きの荒さ2.45%→リスク中→-4点",
-        "5日騰落率+2.86%→+3点",
         "平均売買代金5,000万円以上→+4点",
         "直近72時間に追加判断へ使える好材料見出しなし→+0点"
       ],
@@ -19847,46 +19848,6 @@
       "news_cautions": []
     },
     {
-      "code": "4183",
-      "name": "三井化学",
-      "market": "プライム（内国株式）",
-      "sector": "化学",
-      "price": 1788.5,
-      "previous_close": 1762.0,
-      "change_pct": 1.5,
-      "five_day_pct": 2.17,
-      "twenty_day_pct": 3.65,
-      "avg_turnover": 4358152602,
-      "score": 78,
-      "tag": "強気",
-      "reasons": [
-        "短期平均が全体平均比+2.60%→+10点",
-        "直近5本は上向き→+12点",
-        "値動きの荒さ1.59%→リスク中→-4点",
-        "5日騰落率+2.17%→+2点",
-        "平均売買代金5,000万円以上→+4点",
-        "直近72時間の好材料見出し1件→+4点"
-      ],
-      "updated_at": "2026-12-30T16:55:47.072295+00:00",
-      "technical_score": 74,
-      "news_score": 4,
-      "information_adjustment": 4,
-      "news_evidence": [
-        {
-          "title": "シティ、JSR買収懸念で三井化学株をニュートラルに格下げ",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hakc1VGFYNHN4TUNvMkZxeHlyZUNudTB3WXFRaVJfdVVlR0xfUnFUalIyU3QyNlMtZU1tV0luTEZZOXp6MkxlZGE5UGFKNGdLVkpFLXhqNlpJc2V1c3NjbkpXZUFRd21xNi1OX2k5WnQ5RzhzOXpN?oc=5",
-          "published_at": "2026-12-30T09:31:00+00:00",
-          "publisher": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-          "official": false,
-          "priority": "参考",
-          "themes": [
-            "企業・決算"
-          ]
-        }
-      ],
-      "news_cautions": []
-    },
-    {
       "code": "9068",
       "name": "丸全昭和運輸",
       "market": "プライム（内国株式）",
@@ -20945,6 +20906,17 @@
       "information_adjustment": 0,
       "news_evidence": [
         {
+          "title": "腫瘍学における人工知能（AI）の世界市場（2026年～2032年）、市場規模（ハードウェア、ソフトウェア、およびサービス）・分析レポートを発表",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Vd1dTNU5mZ0U4VDliYTFEXzU1STdPaDFrWVROLVRxTDRleUtNYXN5OGE2c29UcmhacEZMTzE4SXVCd3AwWHIw?oc=5",
+          "published_at": "2026-12-29T06:00:00+00:00",
+          "publisher": "Newscast.jp",
+          "official": false,
+          "priority": "重要",
+          "themes": [
+            "AI"
+          ]
+        },
+        {
           "title": "ヒューマノイドロボット用全方向移動シャーシの世界市場（2026年～2032年）、市場規模（車輪式シャーシ、履帯式シャーシ、その他）・分析レポートを発表",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NY2s2eXNLeEU2TUl6N0JYOXNaR0FqbHdlVVk4Q0lBY3VJTFBDc0gzOXhOOHRQXzB5cU4wdXd4R0xNN3RzT29oSFl5d0JXZw?oc=5",
           "published_at": "2026-12-28T08:30:00+00:00",
@@ -20953,18 +20925,6 @@
           "priority": "重要",
           "themes": [
             "ロボット"
-          ]
-        },
-        {
-          "title": "データセンター向けAIアクセラレータPCIeカードの世界市場（2026年～2032年）、市場規模（ハーフレングス・ハーフハイトPCIeカード、ハーフレングス・フルハイトPCIeカード）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DUjBMdi1URThVVk1kdVZLV0NVdnZacGJXZ3JCUVlJa0IxVHM0Umw1R3VjMXBmTjB5bS1fbUlPdjBBZi11NlBRVS1TRFBVaFE?oc=5",
-          "published_at": "2026-12-28T05:30:00+00:00",
-          "publisher": "Newscast.jp",
-          "official": false,
-          "priority": "重要",
-          "themes": [
-            "AI",
-            "半導体・基盤"
           ]
         }
       ],
@@ -22606,6 +22566,60 @@
       "information_adjustment": 0,
       "news_evidence": [],
       "news_cautions": []
+    },
+    {
+      "code": "9434",
+      "name": "ソフトバンク",
+      "market": "プライム（内国株式）",
+      "sector": "情報・通信業",
+      "price": 258.1,
+      "previous_close": 253.0,
+      "change_pct": 2.02,
+      "five_day_pct": 0.32,
+      "twenty_day_pct": 7.46,
+      "avg_turnover": 16007484834,
+      "score": 77,
+      "tag": "強気",
+      "reasons": [
+        "短期平均が全体平均比+3.34%→+13点",
+        "直近5本は上向き→+12点",
+        "値動きの荒さ0.81%→リスク低→+4点",
+        "5日騰落率+0.32%→+0点",
+        "平均売買代金5,000万円以上→+4点",
+        "直近72時間の好材料見出し1件→+6点",
+        "注意見出し1件→-12点・自動追加対象外"
+      ],
+      "updated_at": "2026-12-30T16:55:47.072295+00:00",
+      "technical_score": 83,
+      "news_score": 6,
+      "information_adjustment": -6,
+      "news_evidence": [
+        {
+          "title": "孫正義氏、東京電力買収に意欲──ソフトバンクの千兆円AIインフラ構想が浮上",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrbi1jSXBkUGdvU2FiZTBMTEk0SGw0VklUVmRwQXZDd3dISkl2TklINjUzRXBDRzBTUmI2RnNTd2dDUGMtaHZOanFYeFBMTy14LW8xcmhnYlNoVTJfSzJpNldhb3BhZlltY1NmSHh6Um5LeTJh?oc=5",
+          "published_at": "2026-12-28T15:16:23+00:00",
+          "publisher": "BigGo ファイナンス",
+          "official": false,
+          "priority": "重要",
+          "themes": [
+            "AI",
+            "企業・決算"
+          ]
+        }
+      ],
+      "news_cautions": [
+        {
+          "title": "ソフトバンクG、赤字1兆円からの巻き返し…オープンAIの上場が2027年の山場に",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ITE5QN2phd1puVU45dFJzSENvRmJCRzNhSVJqNmtDR2hFcFlCeGZ1VE94d0VndFFkYnJEMVl6M2VLVC1VNlYzQzRGb1FjNm9nNzZ2ejJDM3BWOTI2YkZiNWx3cw?oc=5",
+          "published_at": "2026-12-29T23:30:00+00:00",
+          "publisher": "ニューズウィーク日本版",
+          "official": false,
+          "priority": "重要",
+          "themes": [
+            "AI"
+          ]
+        }
+      ]
     },
     {
       "code": "146A",
@@ -26713,6 +26727,34 @@
         "直近5本は上向き→+12点",
         "値動きの荒さ1.35%→リスク低→+4点",
         "5日騰落率+2.18%→+2点",
+        "平均売買代金5,000万円以上→+4点",
+        "直近72時間に追加判断へ使える好材料見出しなし→+0点"
+      ],
+      "updated_at": "2026-12-30T16:55:47.072295+00:00",
+      "technical_score": 74,
+      "news_score": 0,
+      "information_adjustment": 0,
+      "news_evidence": [],
+      "news_cautions": []
+    },
+    {
+      "code": "4183",
+      "name": "三井化学",
+      "market": "プライム（内国株式）",
+      "sector": "化学",
+      "price": 1788.5,
+      "previous_close": 1762.0,
+      "change_pct": 1.5,
+      "five_day_pct": 2.17,
+      "twenty_day_pct": 3.65,
+      "avg_turnover": 4358152602,
+      "score": 74,
+      "tag": "強気",
+      "reasons": [
+        "短期平均が全体平均比+2.60%→+10点",
+        "直近5本は上向き→+12点",
+        "値動きの荒さ1.59%→リスク中→-4点",
+        "5日騰落率+2.17%→+2点",
         "平均売買代金5,000万円以上→+4点",
         "直近72時間に追加判断へ使える好材料見出しなし→+0点"
       ],
@@ -34071,34 +34113,6 @@
       "news_cautions": []
     },
     {
-      "code": "5019",
-      "name": "出光興産",
-      "market": "プライム（内国株式）",
-      "sector": "石油・石炭製品",
-      "price": 1185.5,
-      "previous_close": 1156.5,
-      "change_pct": 2.51,
-      "five_day_pct": 5.67,
-      "twenty_day_pct": -5.48,
-      "avg_turnover": 6456164885,
-      "score": 66,
-      "tag": "強気",
-      "reasons": [
-        "短期平均が全体平均比-0.58%→-2点",
-        "直近5本は上向き→+12点",
-        "値動きの荒さ1.76%→リスク中→-4点",
-        "5日騰落率+5.67%→+6点",
-        "平均売買代金5,000万円以上→+4点",
-        "直近72時間に追加判断へ使える好材料見出しなし→+0点"
-      ],
-      "updated_at": "2026-12-30T16:55:47.072295+00:00",
-      "technical_score": 66,
-      "news_score": 0,
-      "information_adjustment": 0,
-      "news_evidence": [],
-      "news_cautions": []
-    },
-    {
       "code": "8303",
       "name": "ＳＢＩ新生銀行",
       "market": "プライム（内国株式）",
@@ -35443,6 +35457,46 @@
       "news_cautions": []
     },
     {
+      "code": "6178",
+      "name": "日本郵政",
+      "market": "プライム（内国株式）",
+      "sector": "サービス業",
+      "price": 2317.5,
+      "previous_close": 2275.5,
+      "change_pct": 1.85,
+      "five_day_pct": 2.54,
+      "twenty_day_pct": -6.72,
+      "avg_turnover": 8504585380,
+      "score": 64,
+      "tag": "様子見",
+      "reasons": [
+        "短期平均が全体平均比-1.17%→-5点",
+        "直近5本は上向き→+12点",
+        "値動きの荒さ1.73%→リスク中→-4点",
+        "5日騰落率+2.54%→+3点",
+        "平均売買代金5,000万円以上→+4点",
+        "直近72時間の好材料見出し1件→+4点"
+      ],
+      "updated_at": "2026-12-30T16:55:47.072295+00:00",
+      "technical_score": 60,
+      "news_score": 4,
+      "information_adjustment": 4,
+      "news_evidence": [
+        {
+          "title": "日本郵政が特損718億円 提携先の楽天グループ株大幅下落で 通期予想は維持",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aRElqbnA0R1JTelFJYUo4WDFJZWtnN3FGMXhlU1lhYnIzZ1l1YVBtVXFyTDVBcTQzWldqY016cFVlTFVFTlNNU3FjTTFieVE?oc=5",
+          "published_at": "2026-12-31T00:50:17+00:00",
+          "publisher": "khb東日本放送",
+          "official": false,
+          "priority": "参考",
+          "themes": [
+            "企業・決算"
+          ]
+        }
+      ],
+      "news_cautions": []
+    },
+    {
       "code": "4206",
       "name": "アイカ工業",
       "market": "プライム（内国株式）",
@@ -35684,34 +35738,6 @@
         "直近5本は上向き→+12点",
         "値動きの荒さ1.48%→リスク低→+4点",
         "5日騰落率+0.11%→+0点",
-        "平均売買代金5,000万円以上→+4点",
-        "直近72時間に追加判断へ使える好材料見出しなし→+0点"
-      ],
-      "updated_at": "2026-12-30T16:55:47.072295+00:00",
-      "technical_score": 64,
-      "news_score": 0,
-      "information_adjustment": 0,
-      "news_evidence": [],
-      "news_cautions": []
-    },
-    {
-      "code": "8697",
-      "name": "日本取引所グループ",
-      "market": "プライム（内国株式）",
-      "sector": "その他金融業",
-      "price": 2271.0,
-      "previous_close": 2201.5,
-      "change_pct": 3.16,
-      "five_day_pct": -0.2,
-      "twenty_day_pct": 1.79,
-      "avg_turnover": 7113089348,
-      "score": 64,
-      "tag": "様子見",
-      "reasons": [
-        "短期平均が全体平均比+0.43%→+2点",
-        "直近5本は上向き→+12点",
-        "値動きの荒さ1.93%→リスク中→-4点",
-        "5日騰落率-0.20%→+0点",
         "平均売買代金5,000万円以上→+4点",
         "直近72時間に追加判断へ使える好材料見出しなし→+0点"
       ],
@@ -36671,8 +36697,8 @@
           ]
         },
         {
-          "title": "NTT西日本「証明書発行サービス」に不正アクセス、一部の証明書が外部に漏えい 1枚目の写真・画像",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10b2UwdkExT1Vtb0dyQnFkcVI3XzhOS2t5aVBITFFkR05CSkRDTjhGU2JjTmR0MHJMU2tDcmdkRmFsZXhtYWVLWVh4LVFxTWh3eEJPX3Z3MjJnQ2ZLWXJ3Wl90S1BNc2ktYjM5ZTlUNVIwMzJDbVE?oc=5",
+          "title": "NTT西日本「証明書発行サービス」に不正アクセス、一部の証明書が外部に漏えい",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yQkk3Q2RkeTZleGZXVmdrWk9FbC1wSzFQTXczSjlzdG1DNGp0WVhyazdaZ0hiTzB2dlBGbnRiNWlIeGhVNjhSR1FDSGxSdzNhTTg5UVQwSWdhWkNlX2RKY2E0RnJmTDNUZzRURQ?oc=5",
           "published_at": "2026-12-28T23:05:02+00:00",
           "publisher": "ScanNetSecurity",
           "official": false,
@@ -36682,8 +36708,8 @@
           ]
         },
         {
-          "title": "NTT西日本「証明書発行サービス」に不正アクセス、一部の証明書が外部に漏えい",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yQkk3Q2RkeTZleGZXVmdrWk9FbC1wSzFQTXczSjlzdG1DNGp0WVhyazdaZ0hiTzB2dlBGbnRiNWlIeGhVNjhSR1FDSGxSdzNhTTg5UVQwSWdhWkNlX2RKY2E0RnJmTDNUZzRURQ?oc=5",
+          "title": "NTT西日本「証明書発行サービス」に不正アクセス、一部の証明書が外部に漏えい 2枚目の写真・画像",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LcjZWTTJuRWV3ZHAzT3pQNUdZVFVGa25KX0IwOFZHaFNIV0ZkZDBJV0Ytb09WWWNmajZCcjAtNjVKSlFETHI1WTFmODZwM1I1WU9xV3EzUTNWWUQySWJlWmM5RGQ2OVBlWTdVeUNHYklfZjRoWXc?oc=5",
           "published_at": "2026-12-28T23:05:02+00:00",
           "publisher": "ScanNetSecurity",
           "official": false,
@@ -37647,34 +37673,6 @@
       "news_cautions": []
     },
     {
-      "code": "6178",
-      "name": "日本郵政",
-      "market": "プライム（内国株式）",
-      "sector": "サービス業",
-      "price": 2317.5,
-      "previous_close": 2275.5,
-      "change_pct": 1.85,
-      "five_day_pct": 2.54,
-      "twenty_day_pct": -6.72,
-      "avg_turnover": 8504585380,
-      "score": 60,
-      "tag": "様子見",
-      "reasons": [
-        "短期平均が全体平均比-1.17%→-5点",
-        "直近5本は上向き→+12点",
-        "値動きの荒さ1.73%→リスク中→-4点",
-        "5日騰落率+2.54%→+3点",
-        "平均売買代金5,000万円以上→+4点",
-        "直近72時間に追加判断へ使える好材料見出しなし→+0点"
-      ],
-      "updated_at": "2026-12-30T16:55:47.072295+00:00",
-      "technical_score": 60,
-      "news_score": 0,
-      "information_adjustment": 0,
-      "news_evidence": [],
-      "news_cautions": []
-    },
-    {
       "code": "7337",
       "name": "ひろぎんホールディングス",
       "market": "プライム（内国株式）",
@@ -38373,58 +38371,6 @@
       "information_adjustment": 0,
       "news_evidence": [],
       "news_cautions": []
-    },
-    {
-      "code": "9434",
-      "name": "ソフトバンク",
-      "market": "プライム（内国株式）",
-      "sector": "情報・通信業",
-      "price": 258.1,
-      "previous_close": 253.0,
-      "change_pct": 2.02,
-      "five_day_pct": 0.32,
-      "twenty_day_pct": 7.46,
-      "avg_turnover": 16007484834,
-      "score": 59,
-      "tag": "様子見",
-      "reasons": [
-        "短期平均が全体平均比+3.34%→+13点",
-        "直近5本は上向き→+12点",
-        "値動きの荒さ0.81%→リスク低→+4点",
-        "5日騰落率+0.32%→+0点",
-        "平均売買代金5,000万円以上→+4点",
-        "直近72時間に追加判断へ使える好材料見出しなし→+0点",
-        "注意見出し2件→-24点・自動追加対象外"
-      ],
-      "updated_at": "2026-12-30T16:55:47.072295+00:00",
-      "technical_score": 83,
-      "news_score": 0,
-      "information_adjustment": -24,
-      "news_evidence": [],
-      "news_cautions": [
-        {
-          "title": "ソフトバンクG、赤字1兆円からの巻き返し…オープンAIの上場が2027年の山場に",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ITE5QN2phd1puVU45dFJzSENvRmJCRzNhSVJqNmtDR2hFcFlCeGZ1VE94d0VndFFkYnJEMVl6M2VLVC1VNlYzQzRGb1FjNm9nNzZ2ejJDM3BWOTI2YkZiNWx3cw?oc=5",
-          "published_at": "2026-12-29T23:30:00+00:00",
-          "publisher": "ニューズウィーク日本版",
-          "official": false,
-          "priority": "重要",
-          "themes": [
-            "AI"
-          ]
-        },
-        {
-          "title": "年末年始に“予防的サービス停止”相次ぐ 不正アクセスに備え ソフトバンクや電力会社・クオカード・新宿区など各自治体",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ka1VCRnJjMGUxaFg1bERqaTNRSnJUN3B6Z0xHeFhPc3BpbHI2ZEp6eXRtRFg1TTZIWWFnVERGZC1pcG9UM2RNanl3YzRnOTE3aTRma3JfRkpIMll0WjlpbXF4RDBXR3ozMVdVU19NU2ptaXM?oc=5",
-          "published_at": "2026-12-28T04:15:40+00:00",
-          "publisher": "Excite エキサイト",
-          "official": false,
-          "priority": "重要",
-          "themes": [
-            "企業・決算"
-          ]
-        }
-      ]
     },
     {
       "code": "4966",
@@ -39868,6 +39814,46 @@
       "news_cautions": []
     },
     {
+      "code": "4755",
+      "name": "楽天グループ",
+      "market": "プライム（内国株式）",
+      "sector": "サービス業",
+      "price": 600.0,
+      "previous_close": 606.1,
+      "change_pct": -1.01,
+      "five_day_pct": -0.69,
+      "twenty_day_pct": 9.39,
+      "avg_turnover": 10510601650,
+      "score": 56,
+      "tag": "様子見",
+      "reasons": [
+        "短期平均が全体平均比+7.27%→+15点",
+        "直近5本は下向き→-12点",
+        "値動きの荒さ2.15%→リスク中→-4点",
+        "5日騰落率-0.69%→-1点",
+        "平均売買代金5,000万円以上→+4点",
+        "直近72時間の好材料見出し1件→+4点"
+      ],
+      "updated_at": "2026-12-30T16:55:47.072295+00:00",
+      "technical_score": 52,
+      "news_score": 4,
+      "information_adjustment": 4,
+      "news_evidence": [
+        {
+          "title": "日本郵政が特損718億円 提携先の楽天グループ株大幅下落で 通期予想は維持",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aRElqbnA0R1JTelFJYUo4WDFJZWtnN3FGMXhlU1lhYnIzZ1l1YVBtVXFyTDVBcTQzWldqY016cFVlTFVFTlNNU3FjTTFieVE?oc=5",
+          "published_at": "2026-12-31T00:50:17+00:00",
+          "publisher": "khb東日本放送",
+          "official": false,
+          "priority": "参考",
+          "themes": [
+            "企業・決算"
+          ]
+        }
+      ],
+      "news_cautions": []
+    },
+    {
       "code": "6841",
       "name": "横河電機",
       "market": "プライム（内国株式）",
@@ -40881,6 +40867,47 @@
       "information_adjustment": 0,
       "news_evidence": [],
       "news_cautions": []
+    },
+    {
+      "code": "5019",
+      "name": "出光興産",
+      "market": "プライム（内国株式）",
+      "sector": "石油・石炭製品",
+      "price": 1185.5,
+      "previous_close": 1156.5,
+      "change_pct": 2.51,
+      "five_day_pct": 5.67,
+      "twenty_day_pct": -5.48,
+      "avg_turnover": 6456164885,
+      "score": 54,
+      "tag": "様子見",
+      "reasons": [
+        "短期平均が全体平均比-0.58%→-2点",
+        "直近5本は上向き→+12点",
+        "値動きの荒さ1.76%→リスク中→-4点",
+        "5日騰落率+5.67%→+6点",
+        "平均売買代金5,000万円以上→+4点",
+        "直近72時間に追加判断へ使える好材料見出しなし→+0点",
+        "注意見出し1件→-12点・自動追加対象外"
+      ],
+      "updated_at": "2026-12-30T16:55:47.072295+00:00",
+      "technical_score": 66,
+      "news_score": 0,
+      "information_adjustment": -12,
+      "news_evidence": [],
+      "news_cautions": [
+        {
+          "title": "出光興産の問い合わせ管理システムに不正アクセス、最大4,190件の個人情報漏洩の恐れ 一部データは復旧できず",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlV6M3dXc1E4M0IwTE5Fd3dvai1nZno5cWE2LVVJMDFnMDlya3VKZHBYTXVKMkE0Q3YyR3d6RGUyemVSUWRNNXF0N0taZzltYmZxOXdlYVU0dkJ6eVRtNks1OHZ3dnlWdFJ0NFN2dnpIczd3MjhZWFJqa3l6bDZKMHRMWV9hc2lwbDZneUkzOEpIR1ZLMmtyVS1qdjlMdkU?oc=5",
+          "published_at": "2026-12-31T01:54:10+00:00",
+          "publisher": "合同会社ロケットボーイズ",
+          "official": false,
+          "priority": "重要",
+          "themes": [
+            "企業・決算"
+          ]
+        }
+      ]
     },
     {
       "code": "7184",
@@ -42626,6 +42653,47 @@
       "news_cautions": []
     },
     {
+      "code": "8697",
+      "name": "日本取引所グループ",
+      "market": "プライム（内国株式）",
+      "sector": "その他金融業",
+      "price": 2271.0,
+      "previous_close": 2201.5,
+      "change_pct": 3.16,
+      "five_day_pct": -0.2,
+      "twenty_day_pct": 1.79,
+      "avg_turnover": 7113089348,
+      "score": 52,
+      "tag": "様子見",
+      "reasons": [
+        "短期平均が全体平均比+0.43%→+2点",
+        "直近5本は上向き→+12点",
+        "値動きの荒さ1.93%→リスク中→-4点",
+        "5日騰落率-0.20%→+0点",
+        "平均売買代金5,000万円以上→+4点",
+        "直近72時間に追加判断へ使える好材料見出しなし→+0点",
+        "注意見出し1件→-12点・自動追加対象外"
+      ],
+      "updated_at": "2026-12-30T16:55:47.072295+00:00",
+      "technical_score": 64,
+      "news_score": 0,
+      "information_adjustment": -12,
+      "news_evidence": [],
+      "news_cautions": [
+        {
+          "title": "見学予約登録サイトにおける不正アクセスについて | 日本取引所グループ",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KTkxGUzM2a09CZWFPMnpGZ1RkakctaEVlNk5WcXQzYXhpaWhOdVV5NGhzZ2FtNHFGaDhTdjNNM29USjdRRmNhVWdlZHc1VlVBMjBJMjBuTVhxbmhhNUtqblhoVGhibFp4aUNpWVEwX3hXSW9fS04wYnVrUUg?oc=5",
+          "published_at": "2026-12-29T09:52:50+00:00",
+          "publisher": "日本取引所グループ",
+          "official": true,
+          "priority": "注目",
+          "themes": [
+            "企業・決算"
+          ]
+        }
+      ]
+    },
+    {
       "code": "7860",
       "name": "エイベックス",
       "market": "プライム（内国株式）",
@@ -42755,34 +42823,6 @@
         "直近5本は下向き→-12点",
         "値動きの荒さ1.68%→リスク中→-4点",
         "5日騰落率-0.59%→-1点",
-        "平均売買代金5,000万円以上→+4点",
-        "直近72時間に追加判断へ使える好材料見出しなし→+0点"
-      ],
-      "updated_at": "2026-12-30T16:55:47.072295+00:00",
-      "technical_score": 52,
-      "news_score": 0,
-      "information_adjustment": 0,
-      "news_evidence": [],
-      "news_cautions": []
-    },
-    {
-      "code": "4755",
-      "name": "楽天グループ",
-      "market": "プライム（内国株式）",
-      "sector": "サービス業",
-      "price": 600.0,
-      "previous_close": 606.1,
-      "change_pct": -1.01,
-      "five_day_pct": -0.69,
-      "twenty_day_pct": 9.39,
-      "avg_turnover": 10510601650,
-      "score": 52,
-      "tag": "様子見",
-      "reasons": [
-        "短期平均が全体平均比+7.27%→+15点",
-        "直近5本は下向き→-12点",
-        "値動きの荒さ2.15%→リスク中→-4点",
-        "5日騰落率-0.69%→-1点",
         "平均売買代金5,000万円以上→+4点",
         "直近72時間に追加判断へ使える好材料見出しなし→+0点"
       ],
@@ -45250,6 +45290,34 @@
         "直近5本は上向き→+12点",
         "値動きの荒さ6.23%→リスク高→-10点",
         "5日騰落率-3.77%→-4点",
+        "平均売買代金5,000万円以上→+4点",
+        "直近72時間に追加判断へ使える好材料見出しなし→+0点"
+      ],
+      "updated_at": "2026-12-30T16:55:47.072295+00:00",
+      "technical_score": 49,
+      "news_score": 0,
+      "information_adjustment": 0,
+      "news_evidence": [],
+      "news_cautions": []
+    },
+    {
+      "code": "7803",
+      "name": "ブシロード",
+      "market": "グロース（内国株式）",
+      "sector": "その他製品",
+      "price": 525.0,
+      "previous_close": 505.0,
+      "change_pct": 3.96,
+      "five_day_pct": -4.15,
+      "twenty_day_pct": 12.39,
+      "avg_turnover": 455326625,
+      "score": 49,
+      "tag": "様子見",
+      "reasons": [
+        "短期平均が全体平均比+4.18%→+15点",
+        "直近5本は下向き→-12点",
+        "値動きの荒さ2.13%→リスク中→-4点",
+        "5日騰落率-4.15%→-4点",
         "平均売買代金5,000万円以上→+4点",
         "直近72時間に追加判断へ使える好材料見出しなし→+0点"
       ],
@@ -52901,58 +52969,6 @@
       "information_adjustment": 0,
       "news_evidence": [],
       "news_cautions": []
-    },
-    {
-      "code": "7803",
-      "name": "ブシロード",
-      "market": "グロース（内国株式）",
-      "sector": "その他製品",
-      "price": 525.0,
-      "previous_close": 505.0,
-      "change_pct": 3.96,
-      "five_day_pct": -4.15,
-      "twenty_day_pct": 12.39,
-      "avg_turnover": 455326625,
-      "score": 25,
-      "tag": "弱気",
-      "reasons": [
-        "短期平均が全体平均比+4.18%→+15点",
-        "直近5本は下向き→-12点",
-        "値動きの荒さ2.13%→リスク中→-4点",
-        "5日騰落率-4.15%→-4点",
-        "平均売買代金5,000万円以上→+4点",
-        "直近72時間に追加判断へ使える好材料見出しなし→+0点",
-        "注意見出し2件→-24点・自動追加対象外"
-      ],
-      "updated_at": "2026-12-30T16:55:47.072295+00:00",
-      "technical_score": 49,
-      "news_score": 0,
-      "information_adjustment": -24,
-      "news_evidence": [],
-      "news_cautions": [
-        {
-          "title": "ブシロード、ライブで「不正行為」発表 警察に通報＆今後の入場「無期限で禁止」",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HYUh4dWczRkZYYTg4NFQ0ZDZya2FpcWpmTnJ4QXBzZDRVRlZlU3lyUEZwaENEb1pxVkx3Y3dIR0hMQVZIcWdPX0YyTWpvcDZfd3h5VWVBWmM3YVN0T3BTX0QydXAzNUJYSWZfUzRETUFWVDQxaVE?oc=5",
-          "published_at": "2026-12-28T04:31:14+00:00",
-          "publisher": "産経ニュース",
-          "official": false,
-          "priority": "重要",
-          "themes": [
-            "企業・決算"
-          ]
-        },
-        {
-          "title": "ブシロード、ライブで「不正行為」発表 警察に通報＆今後の入場「無期限で禁止」 (オリコン)",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHRkSGVFVUFIWEdickp0dW9EVzVkaTZRT1hURzczS3FkQzJDYkRSMDR0eWk0bFl2bEl0eFdUR0pZTnY2LTUxOGhPVlIxeG1BaXJzSWE0R3kyQVd2S0V4WUJ1WlhoU0tUTTRnUXF1MDdyRklKUGNIS3lqaUIzRm1JaHBoUVducS15X3l5WC1B?oc=5",
-          "published_at": "2026-12-28T03:50:35+00:00",
-          "publisher": "Yahoo!ニュース",
-          "official": false,
-          "priority": "重要",
-          "themes": [
-            "企業・決算"
-          ]
-        }
-      ]
     },
     {
       "code": "9983",
