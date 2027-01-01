@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:05:02.092873+00:00",
+  "generated_at": "2027-01-01T04:49:26.309247+00:00",
   "universe_count": 4434,
   "covered_count": 4332,
   "cycle_scanned_count": 4434,
@@ -307,6 +307,46 @@
       "news_cautions": []
     },
     {
+      "code": "6305",
+      "name": "日立建機",
+      "market": "プライム（内国株式）",
+      "sector": "機械",
+      "price": 1780.0,
+      "previous_close": 1773.5,
+      "change_pct": 0.37,
+      "five_day_pct": 3.25,
+      "twenty_day_pct": 6.16,
+      "avg_turnover": 4219396514,
+      "score": 92,
+      "tag": "強気",
+      "reasons": [
+        "短期平均が全体平均比+4.57%→+15点",
+        "直近5本は上向き→+12点",
+        "値動きの荒さ1.45%→リスク低→+4点",
+        "5日騰落率+3.25%→+3点",
+        "平均売買代金5,000万円以上→+4点",
+        "直近72時間の好材料見出し1件→+4点"
+      ],
+      "updated_at": "2026-12-31T17:05:02.092873+00:00",
+      "technical_score": 88,
+      "news_score": 4,
+      "information_adjustment": 4,
+      "news_evidence": [
+        {
+          "title": "日立建機・先崎社長が「世界8位から3位へ」の戦略を激白、27年も建機業界は再編・提携が続く…「その渦の中心にいたい」",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtbEdWMDZEUDdVLU5VNjR0VTk1WF9URDEzXzJnaFpjVmdacUJXc09IWmprdF9hUW9pUWxJcEpWRHdoS0wwX2JMMmFMYlE?oc=5",
+          "published_at": "2026-12-30T19:40:00+00:00",
+          "publisher": "ダイヤモンド・オンライン",
+          "official": false,
+          "priority": "参考",
+          "themes": [
+            "企業・決算"
+          ]
+        }
+      ],
+      "news_cautions": []
+    },
+    {
       "code": "1944",
       "name": "きんでん",
       "market": "プライム（内国株式）",
@@ -569,42 +609,9 @@
       "information_adjustment": 0,
       "news_evidence": [],
       "news_cautions": []
-    },
-    {
-      "code": "7326",
-      "name": "ＳＢＩインシュアランスグループ",
-      "market": "グロース（内国株式）",
-      "sector": "保険業",
-      "price": 2135.0,
-      "previous_close": 2116.0,
-      "change_pct": 0.9,
-      "five_day_pct": 5.54,
-      "twenty_day_pct": 5.33,
-      "avg_turnover": 50952810,
-      "score": 91,
-      "tag": "強気",
-      "reasons": [
-        "短期平均が全体平均比+4.40%→+15点",
-        "直近5本は上向き→+12点",
-        "値動きの荒さ1.16%→リスク低→+4点",
-        "5日騰落率+5.54%→+6点",
-        "平均売買代金5,000万円以上→+4点",
-        "直近72時間に追加判断へ使える好材料見出しなし→+0点"
-      ],
-      "updated_at": "2026-12-31T17:05:02.092873+00:00",
-      "technical_score": 91,
-      "news_score": 0,
-      "information_adjustment": 0,
-      "news_evidence": [],
-      "news_cautions": []
     }
   ],
-  "batch_errors": [
-    "9691 両毛システムズ: HTTP Error 404: Not Found (attempt 3/3)",
-    "9334 アイビスホールディングス: HTTP Error 404: Not Found (attempt 3/3)",
-    "9914 植松商会: HTTP Error 404: Not Found (attempt 3/3)",
-    "9239 ケーイーティ: HTTP Error 404: Not Found (attempt 3/3)"
-  ],
+  "batch_errors": [],
   "recommendation_method": "株価・出来高・5日/20日推移に、直近72時間の関連ニュース見出しを加点。注意語のある銘柄は自動追加しません。",
   "line_notification": "送信済み",
   "note": "国内上場銘柄を営業日ごとに全件調査し、通信失敗は最大3回再試行します。ニュースは公開見出しの機械判定で、本文の将来予測ではありません。売買は実行しません。",
